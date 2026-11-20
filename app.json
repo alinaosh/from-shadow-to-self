@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "From Shadow to Self",
+    "slug": "from-shadow-to-self",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F4EDE4",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.zorina.fromshadowtoself"
+    },
+    "android": {
+      "package": "com.zorina.fromshadowtoself",
+      "adaptiveIcon": {
+        "backgroundColor": "#F4EDE4",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-secure-store"
+    ]
+  }
+}

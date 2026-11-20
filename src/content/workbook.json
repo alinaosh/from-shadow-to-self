@@ -1,0 +1,1872 @@
+{
+  "intro": [
+    "The method offers women a path to recovery after psychological abuse, to reclaiming their identity and turning what they have lived through into a new reality.",
+    "The method has an ambitious aim. We want to help women leave toxic relationships, heal inwardly and begin building their lives anew, free of old patterns. We also want to offer the method to clinics, to shed light on a longstanding problem and provide a creative, step-by-step way out of the grip of psychological abuse. Our longer-term ambition is to have a law penalising psychological abuse incorporated into the German Civil Code. Through many examples drawn from life, the method shows that psychological abuse exists, that it is widespread and that it breaks a person down psychologically and, in turn, physically.",
+    "An original method in six stages of liberation, recovery and creation",
+    "FROM SHADOW TO SELF guides a woman from recognising a toxic relationship and freeing herself from it to reclaiming her identity and creating a new life.",
+    "In the first stage, she learns to recognise the mechanisms of psychological abuse, manipulation, devaluation and emotional dependency.",
+    "In the second, she learns to accept what she has lived through, let go of self-blame and reclaim the right to be on her own side.",
+    "In the third, she examines the dynamics of the destructive relationship, her partner's behaviour, her own needs, the boundaries that were violated and the resources she lost.",
+    "In the fourth, she develops her own strategy for leaving safely, taking legal, financial, social and family circumstances into account.",
+    "In the fifth, she rebuilds her identity, self-esteem, independent spirit, professional skills, social ties and ability to make decisions for herself.",
+    "The most original part of the method, however, is the sixth stage, CREATION. It invites a woman to reimagine the time she spent alongside her abuser.",
+    "Instead of seeing those years solely as lost or stolen time, she learns to see what she lived through as precious, if painful, life experience from which something new can be made.",
+    "That experience becomes material for something of her own: a new profession, a book, a creative or social project, a move to another country, the completion of something she set aside, or a wholly different way of living.",
+    "Her personal drama becomes more than a story of destruction. It becomes a starting point for growth. She makes no excuses for what happened. She takes back the right to decide what it means and turns her experience into a creative force. Into art."
+  ],
+  "stages": [
+    {
+      "id": "awakening",
+      "numeral": "I",
+      "title": "Awakening",
+      "subtitle": "Awareness",
+      "epigraph": "“I can't keep pretending nothing is happening.”",
+      "intro": [
+        "“I can't keep pretending nothing is happening.”",
+        "Recognising psychological abuse and identifying recurring patterns of control, devaluation, gaslighting, provocation, financial pressure and emotional swings.",
+        "An important idea from your book is to notice the body's signals: trembling, anxiety, surges of adrenaline, loneliness and fear.",
+        "The woman begins to see what is actually happening for herself, beyond the picture she is being made to accept.",
+        "“This book isn't about how to survive a relationship with an abuser. It's about how, one day, to stop living as his shadow.”"
+      ],
+      "closing": [
+        "At the end of the first stage",
+        "The woman recognises recurring forms of psychological pressure.",
+        "She learns to notice bodily and emotional signals.",
+        "She begins to distinguish what happened from the explanations used to manipulate her.",
+        "She identifies her own triggers.",
+        "She reclaims the right to trust what she feels.",
+        "If you are constantly hurt, frightened or anxious, you don't have to prove that you have a right to feel that way. What you feel deserves attention."
+      ],
+      "blocks": [
+        {
+          "id": "the-mask-and-the-reality-when-love-turns-into-a-",
+          "title": "THE MASK AND THE REALITY. When love turns into a trap",
+          "paragraphs": [
+            "Destructive relationships don't always begin with obvious aggression. A person may be charming, successful, talented, caring and attentive. That is precisely why a woman may struggle to reconcile the person she first knew with the way he behaves later.",
+            "The beginning of a relationship with a narcissist is almost always spectacular. Fireworks of emotion, words and gifts. A full-on assault of affection.",
+            "It usually begins with a dazzling romance and a gallant dandy. There are admiring looks, gifts, flowers, long conversations and the feeling that at last you've met someone who understands your subtlest moods. He may be talented, witty, charming, impeccably educated and successful. He may have an immaculate suit, excellent manners and a remarkable gift for making people warm to him. Your friends, colleagues and relatives may like him. People love inviting him over. He's welcome in any company.",
+            "That is exactly why it is so hard to believe that an entirely different reality might lurk behind the dazzling scenery. Darkness backstage. Rich drapery over a beggared soul and a worm-eaten core. Evil doesn't always come in an ugly guise. Sometimes it wears the most charming face, the guise of an angel.",
+            "In my workbook I have a name for this phenomenon: “Dorian Grayism.”",
+            "That respectable-looking mask can hide something dark and bottomless for a long time. It only comes to light in intimate relationships, behind tightly closed doors.",
+            "And so a woman is left with a painful contradiction. The world sees one man, while she lives with someone else entirely.",
+            "She tries to bring the two images together. She remembers his tenderness, those first months, his flowery speeches. And then how he humiliated her in the morning after a night of sweetness, belittled her in the evening, and by nightfall pretended it had all been a ridiculous misunderstanding.",
+            "Put all the pieces of the puzzle together and take a clear look at the person behind the mask.",
+            "The first step is to stop gazing adoringly at the scenery and finally look at what is happening backstage.",
+            "Shall we take that step together?"
+          ],
+          "exercises": [
+            {
+              "id": "divide-a-sheet-of-paper-in-two",
+              "title": "Divide a sheet of paper in two",
+              "prompt": [
+                "Exercise 1*. Divide a sheet of paper in two. Write down the positive and negative moments in the relationship. Which outnumber the others?"
+              ],
+              "fields": [
+                {
+                  "id": "positive-moments-in-the-relationship",
+                  "label": "Positive moments in the relationship"
+                },
+                {
+                  "id": "negative-moments-in-the-relationship",
+                  "label": "Negative moments in the relationship"
+                }
+              ]
+            },
+            {
+              "id": "the-face-and-the-mask",
+              "title": "The Face and the Mask",
+              "prompt": [
+                "Exercise 2*. “The Face and the Mask”",
+                "Divide the page into two columns.",
+                "Which of his actions did I keep excusing because I wanted to hold on to my first impression of him?"
+              ],
+              "fields": [
+                {
+                  "id": "the-image-i-fell-in-love-with",
+                  "label": "The image I fell in love with"
+                },
+                {
+                  "id": "the-behaviour-i-encountered-later",
+                  "label": "The behaviour I encountered later"
+                },
+                {
+                  "id": "his-words-and-promises",
+                  "label": "His words and promises"
+                },
+                {
+                  "id": "what-he-actually-did-recurring-conflicts-and-vio",
+                  "label": "What he actually did, recurring conflicts and violations of boundaries"
+                },
+                {
+                  "id": "what-he-did-at-the-start-of-the-relationship",
+                  "label": "What he did at the start of the relationship"
+                },
+                {
+                  "id": "the-gap-between-his-words-and-his-actions-and-th",
+                  "label": "The gap between his words and his actions, and the effect on how I felt"
+                },
+                {
+                  "id": "the-qualities-i-admired",
+                  "label": "The qualities I admired"
+                },
+                {
+                  "id": "my-expectations",
+                  "label": "My expectations"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "the-web-of-control-how-your-will-disappears-with",
+          "title": "The web of control. How your will disappears without your noticing",
+          "paragraphs": [
+            "Control is the narcissist's main means of exerting pressure on someone close. It gives him the appearance of having reality under control. He has no command of his inner world, where there is chaos and emptiness. His access to emotion is limited, his repertoire reduced to instinct. He has no real connection with his own “self.” So he turns outward. His partner's appearance (“Why have you let your hair down? You have small children.”), how she prepares the food (“How much salt did you put in? Did you remember the sugar? And where's the recipe anyway?”). It's all a matter of pulling someone else's strings to sustain the illusion that you're the puppeteer. The narcissist sees the people around him as characters in a play. Hence his passion for games and play-acting. What this scheme overlooks is that some puppets are alive. They can escape from Karabas-Barabas's world and take the little golden key with them.",
+            "“He corrected what she ordered at cafés, how she set the table, how she cooked for the children, how she spoke to people. Her clothes. Her nakedness.”",
+            "But control rarely begins with an order: “From now on, you'll do only what I tell you.”",
+            "It is much more inventive than that.",
+            "First comes a remark about your dress. Then your hair. Then a friend he doesn't like. The job that takes up too much of your time. Relatives who are supposedly a bad influence. The money you spend all wrong. The way you cook, speak, raise the children, welcome guests and order coffee.",
+            "At some point you discover that an invisible director has taken over your life. He corrects your movements, your lines, your desires, even the inflection of your voice.",
+            "You no longer choose freely. Before you decide, you weigh up whether he will like your choice.",
+            "There is an image in my book that I especially love:",
+            "“He was everywhere, a spider spinning his sticky web around every free movement of her wings. Every expression of free will.”",
+            "That is how it happens. There is no single great blow, just a thousand tiny threads. Each thread, on its own, seems almost invisible. Together they form a web that is harder and harder to escape.",
+            "One day a woman wakes up like a butterfly pinned to a collector's wall or tangled in a web to die. She can't move an inch freely. She realises it has been a long time since she bought herself anything without running it past him, met friends without explaining herself, said her plans aloud or made a decision without fearing the consequences.",
+            "She still lives in her own home, but the space in which she is free is shrinking fast."
+          ],
+          "exercises": [
+            {
+              "id": "ask-yourself-where-care-ends-and-control-begins-",
+              "title": "Ask yourself where care ends and control begins in your life",
+              "prompt": [
+                "Exercise 2*. Ask yourself where care ends and control begins in your life.",
+                "Care leaves a person free. Control takes that freedom away, little by little."
+              ],
+              "fields": [
+                {
+                  "id": "write-down-what-you-did-of-your-own-accord-and-w",
+                  "label": "Write down what you did of your own accord and what was subject to control. Which predominates?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "provocation-when-the-ground-falls-away-beneath-y",
+          "title": "Provocation. When the ground falls away beneath your feet",
+          "paragraphs": [
+            "Some people speak for the sole purpose of throwing you off balance. Understanding you is beside the point.",
+            "Provocation is a narcissist's signature move. Important information is dropped into a mundane exchange and blurred into the background. Words that could change your life are slipped in between the lines. Somewhere between the shopping and the weekend plans comes a sentence that sends a chill down your spine. A sudden accusation, a dubious piece of news, a hint of infidelity, a threat to leave, an unexpected pronouncement about money or the children. (“If you don't sign the house over to me, I'll have you thrown out of the country without the children or your papers,” he said casually, still chopping the salad.) It's like driving at full speed when a wheel suddenly comes off. The car lurches sideways. You lose control. That is hardly the moment to calmly take stock of the traffic.",
+            "And then comes the most interesting part. The person who caused the emotional pile-up may watch your reaction without so much as blinking.",
+            "You cry. You're hysterical. You're outraged. You're a troublemaker. You try to make sense of it. You can't let go of the past. You fall silent. You have nothing to say for yourself.",
+            "Whatever she does, the woman ends up taking the blame.",
+            "Little by little, she begins to fear her own emotions. She tries to speak more softly, smile more often, ask fewer questions. Anything to keep the next storm from breaking.",
+            "There are two reasons for this. The first is to confuse and disorient the partner, to pull the ground out from under him or her. The second is the abuser's deep-seated cowardice. Narcissists are cowards to the core. They are incapable of making a direct, honest move, taking a difficult decision, especially one that does them no favours, or admitting they were wrong. The other face of cowardice is aggression and a spiteful, secret envy of courageous people.",
+            "Narcissists break off relationships easily because they cannot value another person's individuality. Narcissistic men, for example, cannot appreciate a woman for who she is. To them all their partners blur together, as though thrown into one pot, which they empty out like yesterday's soup as soon as it boils. This is why lasting relationships with narcissists are impossible. They cannot see the person. Whatever qualities they see in a partner, they try to appropriate or devalue.",
+            "Are you really obliged to spend your life crossing a minefield someone laid in your own home?",
+            "N.B. You are living under moral occupation, and you can put a stop to it."
+          ],
+          "exercises": [
+            {
+              "id": "write-down-the-times-someone-provoked-you-into-r",
+              "title": "Write down the times someone provoked you into reacting",
+              "prompt": [
+                "Exercise 3*. Write down the times someone provoked you into reacting. Recall the circumstances. Did they recur? A person's true nature shows through in what they do repeatedly. Do you feel any closer to understanding your “hero” at his core?"
+              ],
+              "fields": [
+                {
+                  "id": "my-reflection",
+                  "label": "My reflection"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "words-as-weapons-the-narcissist-s-verbal-licence",
+          "title": "Words as weapons. The narcissist's verbal licence",
+          "paragraphs": [
+            "“In the beginning was the Word.” The word is one of the oldest and most powerful instruments of creation.",
+            "With an abuser, a word becomes “more frightening than a gun.” It destroys a person by eating away at the very foundations of the psyche. Devaluation on every level is the narcissist's main aim. Once someone has lost faith in herself, it is easier to rule her, bend her to your will and roll right over her with the full weight of someone else's.",
+            "Especially when those words come from the person you entrusted with your body and soul, your home, your children, your dreams and secrets. Your life.",
+            "In my book I use the expression “verbal licence.” I chose it deliberately. The narcissist has no moral brakes, much less verbal ones. A soul clogged with rubbish spews it up in choice obscenities. These eruptions of rage come from a moral lawlessness at the core of his personality that knows no bounds. It is a deliberate desire to humiliate someone close. At work or with friends, the abuser knows how to restrain himself.",
+            "A term of endearment can turn into a filthy insult in seconds. In psychological terms, it's a “cold shower.” “Darling” becomes “a complete piece of shit.” A woman who was admired yesterday is told today that she is a worthless mother, a bad homemaker, stupid, incompetent and unwanted. All in the space of moments. The insult may be indirect, yet certain words give the whole sentence an air of finality, making the other person doubt herself and believe she is fundamentally flawed. The worst part is that it happens over and over.",
+            "“Again,” “once again,” “always,” “never.” These are words the manipulator reaches for. Like drops of poison, they seep into your consciousness day after day. His choice of words makes his partner sound permanently misshapen, defective.",
+            "“You've cooked it wrong again. You're late again. You always ruin everything. You'll never learn a thing.”",
+            "A great inkblot lands on the brightest of souls. He tracks so much dirt through it that you'll spend the rest of your life cleaning up.",
+            "The trick is to make you lose sight of yourself and see yourself through the murky glass of another person's unkind gaze. To bury yourself in verbal rubbish. Repetition erodes confidence. A new, worthless person is made out of “never,” “always,” “again,” “once again,” forever failing to be what she should be.",
+            "And the woman begins to see herself through the eyes of the person who humiliates her.",
+            "At some point she can no longer remember that she was once confident, beautiful, talented and accomplished in her work. All of that seems to have been a fluke. Her present helplessness feels like her true nature.",
+            "N.B. What someone calls you does not define who you are."
+          ],
+          "exercises": [
+            {
+              "id": "divide-a-sheet-of-paper-in-two",
+              "title": "Divide a sheet of paper in two",
+              "prompt": [
+                "Exercise 4*. Divide a sheet of paper in two. On one side, collect the expressions you heard over and over. On the other, write down how you saw yourself before you met this person."
+              ],
+              "fields": [
+                {
+                  "id": "how-many-killer-words-are-there-how-often-do-the",
+                  "label": "How many killer words are there? How often do they recur? Do you want to live every day in this torrent of verbal rubbish?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "emotional-swings-from-cruelty-to-gifts",
+          "title": "Emotional swings. From cruelty to gifts",
+          "paragraphs": [
+            "There is one especially insidious trap: the alternation of pain and tenderness.",
+            "First you are hurt. Then you are blamed for being hurt. And suddenly there is a gift, an affectionate word, an invitation to dinner or a suggestion that you spend a wonderful weekend together.",
+            "And you hope again. Toxic people use these “roller-coaster rides” to violate a partner's otherwise healthy psyche. Early on, the partner is swept up in a rush of adrenaline and mistakes it for being madly in love.",
+            "The book describes a scene in which, after an act of betrayal and cruelty, the partner suggests “going shopping” and “having dinner at a restaurant.”",
+            "“The horse sensed Alya's uncertainty. Animals pick up adrenaline in an instant. She was frightened. Why had he left her in this desert with a Bedouin who couldn't speak a single European language? As though he'd thrown her into the open sea and told her to learn to swim. Shock, panic and the feeling of being abandoned. The horse wouldn't obey. It jerked beneath her, then suddenly bolted. The Egyptian driver was shouting something in Arabic, gesturing frantically. Any second now she'd end up under this idiotic mare and be dragged mercilessly through the desert. By some miracle her hapless guide caught up at full gallop and brought the unruly animal under control.",
+            "But something in Alya had snapped. When they stopped alongside Patrick, she could barely speak. Her whole body was shaking and tears streamed from her eyes.",
+            "“Why did you leave me? I was so scared!”",
+            "“It's your own fault. You picked the wrong horse. If you don't know what you're doing, don't go getting yourself into it.”",
+            "Alya hadn't “got herself into it.” She'd given in after he'd kept urging her to try it with him. She hadn't wanted a fight or an argument. She hadn't wanted to disturb the harmony between them. But this was the first signal from the hell of psychological abuse she had allowed herself to be dragged into.",
+            "That evening, the very day Alya had somehow managed to stay in the saddle and had almost been thrown by a crazed horse, he suggested they go shopping, as though nothing had happened.”",
+            "First comes the cruelty, then the “kind” gesture to cover it up.",
+            "Manipulation of this kind happened quite often. Trip someone up and blame them: “You tripped all by yourself.” Then buy them ice cream to make it all better, as you would for a child.",
+            "Toxic people use these “roller-coaster rides” to violate a partner's otherwise healthy psyche. In the early days, the partner is swept up in a rush of adrenaline and mistakes it for being madly in love.",
+            "What a little thing it seems. A minor incident. He bought a present. You made up. Why go back over something unpleasant?",
+            "Shopping is beside the point. The original cruelty disappears from sight. The splendid gesture takes centre stage. And the woman once again finds herself in the role of someone who ought to be grateful that they made up. So the emotional carousel takes shape: pain, hope, relief, fresh pain.",
+            "And each time they make up, it seems things will be different now.",
+            "One good evening cannot erase a bad month. Flowers can't undo humiliation. A gift can't take the place of remorse. And tenderness after cruelty is no guarantee that a person has changed.",
+            "Don't rush to wash down betrayal with something sweet, shop it away or Photoshop the real picture. First look at WHAT actually happened.",
+            "N.B. A cool, honest look at what someone did is better than emotional blindness. Look, and you will see."
+          ],
+          "exercises": [
+            {
+              "id": "recall-a-situation-in-which-your-partner-did-som",
+              "title": "Recall a situation in which your partner did something and then trie",
+              "prompt": [
+                "Exercise 5*. Recall a situation in which your partner did something and then tried to smooth it over. Describe what happened and how you felt."
+              ],
+              "fields": [
+                {
+                  "id": "my-reflection",
+                  "label": "My reflection"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "the-body-is-the-best-barometer-of-a-relationship",
+          "title": "The body is the best barometer of a relationship. Learn to listen to yours",
+          "paragraphs": [
+            "The body is always sending signals.",
+            "Sometimes the soul has already understood everything while the mind is still bargaining.",
+            "“Maybe I'm exaggerating?”",
+            "“Maybe he's just tired?”",
+            "“Maybe I'm too sensitive?”",
+            "“Things are good between us on the whole, though…”",
+            "The body, meanwhile, is living a different life altogether.",
+            "Shaking. Legs like cotton wool. Tremors. Waves of adrenaline. A gnawing sadness. Fear of abandonment. Loneliness even with someone close. Feeling you can't take a steady breath when you hear the door opening. Fear of asking a simple question or expressing an opinion of your own.",
+            "Other signs can include irregular periods, sores on the body, panic attacks, a racing heart, blood pressure changes, low mood. Apathy. And much more besides.",
+            "Shaking or trembling before speaking with your partner, legs like cotton wool, a racing heart, tense muscles, disrupted sleep, sudden waves of anxiety.",
+            "The sorrow you carry inside, the vulnerability of body and soul, all these are signals worth listening to.",
+            "A woman needs to learn to listen to herself before her body starts crying out for help.",
+            "You don't have to wait for an explosive row, for someone to pound a fist on the table or for fear to become your regular companion every evening.",
+            "If you are always tense around someone, afraid of his reaction, forced to watch every word and no longer feel free, pause and listen to what you are feeling.",
+            "These sensations cannot establish a diagnosis or prove abuse on their own. They deserve your attention. The body can alert you to tension, a lack of safety and chronic stress.",
+            "N.B. You don't need to go to a doctor. You need to get yourself physically out of the cage."
+          ],
+          "exercises": [
+            {
+              "id": "write-down-any-physical-symptoms-that-first-appe",
+              "title": "Write down any physical symptoms that first appeared during the rela",
+              "prompt": [
+                "Exercise 6*. Write down any physical symptoms that first appeared during the relationship."
+              ],
+              "fields": [
+                {
+                  "id": "situation",
+                  "label": "Situation"
+                },
+                {
+                  "id": "what-happened-in-my-body",
+                  "label": "What happened in my body"
+                },
+                {
+                  "id": "what-emotion-came-up",
+                  "label": "What emotion came up"
+                },
+                {
+                  "id": "what-i-did",
+                  "label": "What I did"
+                },
+                {
+                  "id": "a-conversation-about-money",
+                  "label": "A conversation about money"
+                },
+                {
+                  "id": "tension-shaking",
+                  "label": "Tension, shaking"
+                },
+                {
+                  "id": "fear",
+                  "label": "Fear"
+                },
+                {
+                  "id": "went-quiet",
+                  "label": "Went quiet"
+                }
+              ]
+            },
+            {
+              "id": "questions-for-reflection",
+              "title": "Questions for reflection",
+              "prompt": [
+                "Questions for reflection",
+                "The woman begins to notice the connections between events, her emotional reactions and what happens in her body."
+              ],
+              "fields": [
+                {
+                  "id": "which-bodily-sensations-recur-most-often",
+                  "label": "Which bodily sensations recur most often?"
+                },
+                {
+                  "id": "which-topics-or-situations-make-me-most-anxious",
+                  "label": "Which topics or situations make me most anxious?"
+                },
+                {
+                  "id": "what-have-i-stopped-doing-to-avoid-setting-off-a",
+                  "label": "What have I stopped doing to avoid setting off a conflict?"
+                },
+                {
+                  "id": "when-did-i-last-feel-calm-around-my-partner",
+                  "label": "When did I last feel calm around my partner?"
+                },
+                {
+                  "id": "what-signals-from-my-own-body-have-i-ignored-for",
+                  "label": "What signals from my own body have I ignored for a long time?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "recognising-destructive-patterns-of-behaviour",
+          "title": "Recognising destructive patterns of behaviour",
+          "paragraphs": [
+            "At this stage, look closely at what your partner actually does. Set labels and diagnoses aside.",
+            "Patterns you may recognise",
+            "Control. Interfering with what you wear, eat, whom you talk to, how you work, where you go and what you decide day to day.",
+            "Devaluation. Systematic criticism of your appearance, abilities, parenting or professional work.",
+            "Gaslighting. Denying what happened, distorting the facts and shifting responsibility.",
+            "Provocation. Deliberately creating emotional tension.",
+            "Ultimatums. Forcing you to choose between your partner and your own needs, your children, your elderly parents, and so on.",
+            "“If you stay in touch with your relatives, we're through.” “If you get a job, we'll split our finances entirely.” “If you don't quit smoking, I'll divorce you.” The list goes on. Ultimatums and forcing someone to make choices that could upend their life are forms of pressure used by the narcissistic abuser. They are visible from the very beginning of a relationship.",
+            "Financial pressure. Restricting access to money, threatening to take away resources and preventing you from earning independently.",
+            "Erasure of identity. Ignoring a woman's name, achievements, opinions and role in the family, and distorting the picture of who she is as a mother.",
+            "Isolation. Restricting contact with loved ones and people who might offer support, and limiting social and professional ties."
+          ],
+          "exercises": [
+            {
+              "id": "what-really-happened",
+              "title": "What really happened?",
+              "prompt": [
+                "Exercise*. “What really happened?”",
+                "Choose five situations you still have doubts about.",
+                "For each situation, write down your answers.",
+                "Start by reconstructing the sequence of events. There will be time later to think about the other person's motives."
+              ],
+              "fields": [
+                {
+                  "id": "what-words-were-spoken",
+                  "label": "What words were spoken?"
+                },
+                {
+                  "id": "what-did-my-partner-do",
+                  "label": "What did my partner do?"
+                },
+                {
+                  "id": "how-did-my-partner-explain-what-happened",
+                  "label": "How did my partner explain what happened?"
+                },
+                {
+                  "id": "what-facts-support-my-recollection",
+                  "label": "What facts support my recollection?"
+                },
+                {
+                  "id": "how-do-i-see-the-situation-today",
+                  "label": "How do I see the situation today?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "money-work-and-the-right-to-a-life-of-your-own",
+          "title": "Money, work and the right to a life of your own",
+          "paragraphs": [
+            "The outward generosity of the love-bombing phase is for show, straight out of the movies. Gifts are bait to draw you into the spider's web. The narcissist's gifts in those first lyrical months, sometimes years, invariably give way to stinginess during life's most special moments: a wedding, a birthday, the birth of a child. The abuser is pathologically miserly by nature, as sparing with sincere words as with sincere deeds. His miserliness springs from spiritual poverty and an empty soul. One supreme god inhabits that inner abyss: the golden calf. The narcissist's passion for money and reluctance to part with it are his essence, his fetish, his chief religion. Psychologically, they're also a form of compensatory self-therapy. Once everything living has been thrown overboard from the ship of life, he clutches the ship itself with every tentacle, clinging to material things, to the lifeless wreckage after his personal fiasco.",
+            "Financial dependence is one of the strongest threads in the web.",
+            "*A note for women living abroad. If marriage has taken you to another country, be especially watchful. An abuser feels freer in his own country. Living abroad gives him a particularly rich arsenal of weapons for psychological terror.",
+            "On his home turf, the moral terrorist spreads his predatory wings. Abroad he may still wear the mask of decency. Back in his own surroundings, he pulls it off and, sprawling like Putin, takes the best seat in the house. Everyone else is banished to the gallery. It's easier to lord it over a victim with little power in your own country. Living abroad gives him more openings for psychological abuse and plenty of room to manoeuvre: “You don't know the language,” “You haven't learned the laws,” “You won't find a job,” “You don't understand how people think here,” “You don't have papers,” and on and on. It's a holiday for the narcissist. Drink up, live it up, be merry, his hour of glory has come. For the person on the other side, the dark night of psychological abuse begins. The abuser will always exploit the genuine, temporary disadvantages his partner faces and deliberately turn her strengths inside out: “Why did you cook so much? Haven't you got anything better to do?” “Taking classes again? You'll never learn the language anyway.” The moral maniac's arsenal is varied and ingenious. If you're moving abroad, prepare in advance. Essential gear for an emigrant includes the language, knowledge of the law, a financial cushion or, better still, a job lined up.",
+            "The abuser always tries to press his partner into a conventional mould, to make her blend into the crowd and conform to familiar standards. It makes him uncomfortable and works against him when she shows any individuality.",
+            "“You can't do anything.”",
+            "“You'll never earn a living.”",
+            "“Who would hire you?”",
+            "“You'll be lost without me.”",
+            "These words do more than insult. Bit by bit, they rob a woman of her sense of what she can do.",
+            "If you hear for years that you're worth nothing, one day you may start to believe it.",
+            "Every woman can move at her own pace, and money alone won't solve everything. Still, an education of your own, professional skills, experience, an income and the ability to decide what to do with your money all matter. They are the bricks with which you build personal freedom.",
+            "Women who have moved abroad are especially vulnerable when they have no family nearby, are still learning the language and depend on their partners for paperwork, housing and income. Especially with small children to care for.",
+            "N.B. “The only road back to yourself leads through work of any kind, education and the financial independence they bring.”"
+          ],
+          "exercises": [
+            {
+              "id": "write-down-incidents-in-your-life-together-that-",
+              "title": "Write down incidents in your life together that involved money",
+              "prompt": [
+                "Exercise 7*. Write down incidents in your life together that involved money. What do they tell you about your partner? List the resources you could draw on to become financially independent of him, such as education, language, a profession, practical skills, savings or help from family."
+              ],
+              "fields": [
+                {
+                  "id": "my-reflection",
+                  "label": "My reflection"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "triggers-and-emotional-memory",
+          "title": "Triggers and emotional memory",
+          "paragraphs": [
+            "A trigger is something that sets off a strong emotional or bodily response linked to a past experience.",
+            "It could be a word, a smell, music, a touch, the sound of a door opening, a notification on a phone, a particular place or time of day. Often it was part of the traumatic experience itself: a child crying, the noise of a car, being high up, a picture, a television programme. For people who have experienced psychological or physical abuse, a touch, a word, even an invitation on a date may be a trigger, as may anything that recalls what happened before or during the abuse. People who are prone to psychological abuse often use triggers unconsciously. They repeat music, words or touches at particular moments, marking certain events in their partner's memory. This creates psychological dependence. An everyday occurrence may also be a trigger. Dishes clattering early in the morning, for example, the monotonous drip of water or a particular scent."
+          ],
+          "exercises": [
+            {
+              "id": "my-triggers",
+              "title": "My triggers",
+              "prompt": [
+                "Exercise*. “My triggers”",
+                "Then make your own grounding card.",
+                "Name five things I can see around me.",
+                "Feel my feet resting firmly on the floor.",
+                "Breathe out slowly a few times.",
+                "Remind myself where I am and what day it is.",
+                "Reach out to someone I trust.",
+                "There is no need to deliberately summon painful memories or face them alone."
+              ],
+              "fields": [
+                {
+                  "id": "what-makes-me-suddenly-anxious",
+                  "label": "What makes me suddenly anxious?"
+                },
+                {
+                  "id": "what-words-take-me-back-to-the-past",
+                  "label": "What words take me back to the past?"
+                },
+                {
+                  "id": "what-situations-leave-me-feeling-helpless",
+                  "label": "What situations leave me feeling helpless?"
+                },
+                {
+                  "id": "what-happens-in-my-body",
+                  "label": "What happens in my body?"
+                },
+                {
+                  "id": "what-helps-me-come-back-to-the-present",
+                  "label": "What helps me come back to the present?"
+                },
+                {
+                  "id": "when-i-feel-anxious-i-can",
+                  "label": "When I feel anxious, I can:"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acceptance",
+      "numeral": "II",
+      "title": "Acceptance",
+      "subtitle": "Making peace with reality",
+      "epigraph": null,
+      "intro": [
+        "ACCEPTANCE. Stop fighting reality and stop blaming yourself.",
+        "Purpose of this stage",
+        "Realising what is happening does not mean a woman is immediately ready to change anything.",
+        "Recognising the facts often ushers in a difficult period. There is disappointment, shame, anger, fear of the future, regret for the lost years and a painful reckoning with what she had hoped for.",
+        "She may still hope that her partner will change. She may look for reasons for his behaviour, remember the good times and hope that their former closeness will return.",
+        "Acceptance does not mean approving of abuse or agreeing with what happened.",
+        "Acceptance means acknowledging reality without taking responsibility for someone else's behaviour.",
+        "Yes, this is happening to me. And I have the right to acknowledge it.",
+        "Accepting the situation means putting an end to the bargaining that goes on inside: “Maybe I'm exaggerating?” “Maybe he'll change?” “Maybe it's my fault?”",
+        "Distinguish your responsibility for your own behaviour from the aggressor's responsibility for the abuse.",
+        "There is no need to rush to forgive the aggressor. But you do need to forgive yourself.",
+        "The woman stops denying what is happening and begins to reclaim the right to her own feelings and decisions."
+      ],
+      "closing": [
+        "At the end of the second stage",
+        "Acknowledges the reality of the relationship.",
+        "Stops substituting hopes for facts.",
+        "Begins to distinguish her responsibility from her partner's.",
+        "Allows herself to grieve.",
+        "Begins to let go of self-blame.",
+        "Becomes inwardly ready for change.",
+        "N.B. It is not your fault that someone knowingly hurt you. Forgive yourself, but not the abuser."
+      ],
+      "blocks": [
+        {
+          "id": "accepting-the-facts",
+          "title": "Accepting the facts",
+          "paragraphs": [
+            "Facts. The surest inoculation against illusions.",
+            "The memory of a woman caught in an emotional trap often resembles an old reel of film in which the loveliest frames somehow keep covering up the most painful, torn ones.",
+            "After a quarrel, what comes to mind is that first trip to the sea. After a humiliation, his tenderness on her birthday. After yet another promise, that one evening when everything felt like heaven on earth.",
+            "And there you are, ready to believe again.",
+            "Take note: “The best inoculation against going back to an abuser's lair is the facts.”",
+            "Facts can't seduce you in a silky voice. They have no eyes, no charm. They simply lie there in front of you.",
+            "What happened? What was said? How often does it happen? How did the conflict end? Did he acknowledge his responsibility? Did his behaviour change?",
+            "Write it down. There's no need for revenge or to build a case against anyone. Write so that, one day, you don't mistake another lavish set for reality.",
+            "If keeping a record could put you at risk, make sure you have a safe place and device. Your safety matters more than any notes.",
+            "*You can live for years between two realities: the one you see and the one you keep believing in.",
+            "“He loves me. He just doesn't know how to show his feelings.”",
+            "“He'll change when the problems go away.”",
+            "“I just need to hold on a little longer.”",
+            "“If I get my behaviour right, there'll be fewer conflicts.”"
+          ],
+          "exercises": [
+            {
+              "id": "fact-or-hope",
+              "title": "Fact or hope?",
+              "prompt": [
+                "Exercise 1. “Fact or hope?”",
+                "Divide a sheet of paper in two.",
+                "Write down specific actions and events that keep recurring.",
+                "Write down promises, fantasies, expectations and the future you imagine.",
+                "Once you have filled in both sides, answer these questions."
+              ],
+              "fields": [
+                {
+                  "id": "what-facts-do-i-know",
+                  "label": "What facts do I know?"
+                },
+                {
+                  "id": "what-do-i-keep-hoping-for",
+                  "label": "What do I keep hoping for?"
+                },
+                {
+                  "id": "which-of-my-expectations-are-backed-up-by-action",
+                  "label": "Which of my expectations are backed up by actions?"
+                },
+                {
+                  "id": "what-keeps-recurring-despite-my-efforts-to-chang",
+                  "label": "What keeps recurring despite my efforts to change the situation?"
+                },
+                {
+                  "id": "how-many-times-have-i-already-given-the-relation",
+                  "label": "How many times have I already given the relationship another chance?"
+                },
+                {
+                  "id": "what-would-actually-have-to-change-for-me-to-fee",
+                  "label": "What would actually have to change for me to feel safe?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "letting-go-of-self-blame",
+          "title": "Letting go of self-blame",
+          "paragraphs": [
+            "One of the hardest consequences of psychological abuse is gradually taking on someone else's judgement of you as your own.",
+            "A woman starts to believe she isn't beautiful, intelligent, calm or attractive enough, that she isn't a good enough mother or successful enough in her work.",
+            "She may blame herself for trusting him, for giving in, for trying to keep her family together and for spending years waiting for things to change.",
+            "Words as weapons. The narcissist's verbal licence.",
+            "“In the beginning was the Word.” The word is one of the oldest and most powerful instruments of creation.",
+            "With an abuser, a word becomes “more frightening than a gun.” It destroys a person by eating away at the very foundations of the psyche. Devaluation on every level is the narcissist's main aim. Once someone has lost faith in herself, it is easier to rule her, bend her to your will and roll right over her with the full weight of someone else's.",
+            "Especially when those words come from the person you entrusted with your body and soul, your home, your children, your dreams and secrets. Your life.",
+            "In my book I use the expression “verbal licence.” I chose it deliberately. The narcissist has no moral brakes, much less verbal ones. A soul clogged with rubbish spews it up in choice obscenities. These eruptions of rage come from a moral lawlessness at the core of his personality that knows no bounds. It is a deliberate desire to humiliate someone close. At work or with friends, the abuser knows how to restrain himself.",
+            "A term of endearment can turn into a filthy insult in seconds. In psychological terms, it's a “cold shower.” “Darling” becomes “a complete piece of shit.” A woman who was admired yesterday is told today that she is a worthless mother, a bad homemaker, stupid, incompetent and unwanted. All in the space of moments. The insult may be indirect, yet certain words give the whole sentence an air of finality, making the other person doubt herself and believe she is fundamentally flawed. The worst part is that it happens over and over.",
+            "“Again,” “once again,” “always,” “never.” These are words the manipulator reaches for. Like drops of poison, they seep into your consciousness day after day. His choice of words makes his partner sound permanently misshapen, defective.",
+            "“You've cooked it wrong again. You're late again. You always ruin everything. You'll never learn a thing.”",
+            "A great inkblot lands on the brightest of souls. He tracks so much dirt through it that you'll spend the rest of your life cleaning up.",
+            "The trick is to make you lose sight of yourself and see yourself through the murky glass of another person's unkind gaze. To bury yourself in verbal rubbish. Repetition erodes confidence. A new, worthless person is made out of “never,” “always,” “again,” “once again,” forever failing to be what she should be.",
+            "And the woman begins to see herself through the eyes of the person who humiliates her.",
+            "At some point she can no longer remember that she was once confident, beautiful, talented and accomplished in her work. All of that seems to have been a fluke. Her present helplessness feels like her true nature.",
+            "N.B. What someone calls you does not define who you are."
+          ],
+          "exercises": [
+            {
+              "id": "someone-else-s-words-do-not-define-me",
+              "title": "Someone else's words do not define me",
+              "prompt": [
+                "Exercise 4*. “Someone else's words do not define me”",
+                "Divide a sheet of paper in two. On one side, collect the expressions and phrases that were used against you over and over. On the other, write down how you saw yourself before you met this person."
+              ],
+              "fields": [
+                {
+                  "id": "you-can-t-do-anything",
+                  "label": "“You can't do anything.”"
+                },
+                {
+                  "id": "you-never-get-anything-right",
+                  "label": "“You never get anything right.”"
+                },
+                {
+                  "id": "you-re-a-bad-mother",
+                  "label": "“You're a bad mother.”"
+                },
+                {
+                  "id": "you-won-t-manage-without-me",
+                  "label": "“You won't manage without me.”"
+                },
+                {
+                  "id": "how-many-killer-words-are-there-how-often-do-the",
+                  "label": "How many killer words are there? How often do they recur? Do you want to live every day in this torrent of verbal rubbish?"
+                },
+                {
+                  "id": "what-someone-said-to-me",
+                  "label": "What someone said to me"
+                },
+                {
+                  "id": "how-i-began-to-see-myself",
+                  "label": "How I began to see myself"
+                },
+                {
+                  "id": "what-the-facts-show",
+                  "label": "What the facts show"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "living-through-loss",
+          "title": "Living through loss",
+          "paragraphs": [
+            "Sometimes a woman loses more than a relationship. She loses the future she imagined, the home she knew, financial stability, her social circle, trust and a sense of safety.",
+            "It matters that we acknowledge the many layers a loss can have."
+          ],
+          "exercises": [
+            {
+              "id": "what-do-i-grieve-for",
+              "title": "What do I grieve for?",
+              "prompt": [
+                "Exercise 3. “What do I grieve for?”",
+                "Complete the sentences.",
+                "*There is no need to hurry yourself into positive thinking. Sadness, anger and regret can be a natural part of recovery."
+              ],
+              "fields": [
+                {
+                  "id": "i-grieve-for-the-time-i",
+                  "label": "I grieve for the time I…"
+                },
+                {
+                  "id": "i-grieve-for-the-energy-i",
+                  "label": "I grieve for the energy I…"
+                },
+                {
+                  "id": "i-grieve-for-the-dreams-i",
+                  "label": "I grieve for the dreams I…"
+                },
+                {
+                  "id": "i-grieve-for-the-opportunities-i-turned-away-fro",
+                  "label": "I grieve for the opportunities I turned away from…"
+                },
+                {
+                  "id": "i-grieve-for-the-woman-i",
+                  "label": "I grieve for the woman I…"
+                },
+                {
+                  "id": "what-i-most-want-to-get-back-is",
+                  "label": "What I most want to get back is…"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "forgiving-yourself-and-forgiving-the-aggressor",
+          "title": "Forgiving yourself and forgiving the aggressor",
+          "paragraphs": [
+            "The distinction between these two kinds of forgiveness matters especially in this method.",
+            "“Alya waited. And forgave him. She forgave him all the time, falling into an unforgivable vicious circle. She forgave the slights, the mockery, the carelessness, the cruel words tossed casually her way, even the outright lies. She forgave everything for which he had never asked forgiveness. Just as he had never asked for intimacy. He took what he considered his, imperious as a master in his own house.”",
+            "“Don't rush to forgive the aggressor. Don't turn forgiveness into one more duty laid on your shoulders. DO NOT look for excuses for someone who knowingly caused you pain. You are under no obligation to absolve the person who was destroying you.”",
+            "Little by little, she needs to free herself from the endless trial she holds inside herself for having trusted and hoped."
+          ],
+          "exercises": [
+            {
+              "id": "a-letter-to-myself",
+              "title": "A letter to myself",
+              "prompt": [
+                "Exercise 4. “A letter to myself”",
+                "Write a letter to the woman you were at the start of this relationship.",
+                "Begin with these words.",
+                "“My dear girl, I know why you believed him. I know what you hoped for. You wanted love, closeness, a family and safety. You couldn't have known the whole script.”",
+                "Carry on writing. Give your past self the grace of what she knew at the time.",
+                "End with these words.",
+                "“I forgive you for the trust in your heart, for the openness of your soul. And I still believe there is light in every person.”"
+              ],
+              "fields": [
+                {
+                  "id": "my-reflection",
+                  "label": "My reflection"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "analysis",
+      "numeral": "III",
+      "title": "Analysis",
+      "subtitle": "Understanding patterns",
+      "epigraph": "“I want to understand what happened to me and how I ended up in this kind of relationship.”",
+      "intro": [
+        "Purpose of this stage",
+        "After awareness and acceptance comes the need to understand exactly how the destructive relationship took shape and what kept it going.",
+        "The aim of analysis is to understand the mechanisms that kept recurring. Assigning blame for the past is beside the point.",
+        "We look at two sides of the story.",
+        "The partner's behaviour, including the ways he controlled, manipulated, devalued and exerted pressure.",
+        "The woman's own story, including her emotional needs, boundaries, circumstances, fears and what made it hard for her to protect herself.",
+        "Analysis must never become an exercise in blaming the woman. Looking at what made her vulnerable helps reveal where she can find support in future.",
+        "“I want to understand what happened to me and how I ended up in this kind of relationship.”",
+        "The woman gains a fuller picture of the relationship and understands what kept her there."
+      ],
+      "closing": [
+        "At the end of the third stage",
+        "Understands the dynamics of the relationship",
+        "Recognises the ways pressure is exerted",
+        "Sees where she was vulnerable without blaming herself",
+        "Defines her personal boundaries",
+        "Begins to distinguish emotional attachment from safe intimacy",
+        "Gains a clearer picture of what happened",
+        "Understanding how the damage is done is the first step towards no longer living inside that system."
+      ],
+      "blocks": [
+        {
+          "id": "the-cycle-of-a-destructive-relationship",
+          "title": "The cycle of a destructive relationship",
+          "paragraphs": [
+            "The woman looks at the pattern that keeps repeating.",
+            "Provocation or conflict",
+            "Humiliation or withdrawal",
+            "Reconciliation or promises of change",
+            "Temporary improvement",
+            "A return to the old script",
+            "Relationships vary. The purpose of the exercise is to discover what repeats in yours."
+          ],
+          "exercises": [
+            {
+              "id": "the-relationship-circle",
+              "title": "The relationship circle",
+              "prompt": [
+                "Exercise 1. “The relationship circle”",
+                "Draw a circle and divide it into six segments."
+              ],
+              "fields": [
+                {
+                  "id": "the-first-signs-of-tension",
+                  "label": "The first signs of tension"
+                },
+                {
+                  "id": "provocation-or-a-conflict",
+                  "label": "Provocation or a conflict"
+                },
+                {
+                  "id": "emotional-exhaustion",
+                  "label": "Emotional exhaustion"
+                },
+                {
+                  "id": "reconciliation-promises-or-a-temporary-lull",
+                  "label": "Reconciliation, promises or a temporary lull"
+                },
+                {
+                  "id": "a-return-to-the-familiar-pattern",
+                  "label": "A return to the familiar pattern"
+                },
+                {
+                  "id": "in-each-segment-describe",
+                  "label": "In each segment, describe:"
+                },
+                {
+                  "id": "what-your-partner-did",
+                  "label": "What your partner did"
+                },
+                {
+                  "id": "what-happened-afterwards",
+                  "label": "What happened afterwards"
+                }
+              ]
+            },
+            {
+              "id": "questions-to-consider",
+              "title": "Questions to consider",
+              "prompt": [
+                "Questions to consider"
+              ],
+              "fields": [
+                {
+                  "id": "at-what-point-did-i-start-hoping-things-would-ch",
+                  "label": "At what point did I start hoping things would change?"
+                },
+                {
+                  "id": "what-usually-happened-before-the-next-conflict",
+                  "label": "What usually happened before the next conflict?"
+                },
+                {
+                  "id": "which-promises-kept-coming-back",
+                  "label": "Which promises kept coming back?"
+                },
+                {
+                  "id": "what-actually-changed-and-what-stayed-the-same",
+                  "label": "What actually changed, and what stayed the same?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "the-tools-of-psychological-pressure",
+          "title": "The tools of psychological pressure",
+          "paragraphs": [
+            "The manipulator's arsenal of torture",
+            "“The abuser's manipulations look like harmless mischief, like a child picking a fight. That is precisely why, to someone on the outside, the complaints of a person under psychological attack sound baseless or made up. But the devil is in the detail. The tyrant works through small, inconspicuous details of daily life: refusing to let you drink water or go to the toilet, switching off a film just as it gets good or blaring the television when you're about to rest. Turning the air conditioning on in the car when it's already cool, or turning it off in unbearable heat. It's a schoolboy tugging on a pigtail, only this time it's being done to an adult. That is psychological abuse. The manipulator has a vast arsenal of tortures.” *Don't Sleep with the Enemy",
+            "Look at the mechanisms in practice.",
+            "Provocation. Dropping painful information into a conversation, creating uncertainty and deliberately drawing someone into an emotional conflict (discussed in detail in the first stage).",
+            "“Jealousy, uncertainty, provocation. Narcissistic partners, men and women alike, play on these feelings, especially early in the relationship, when the other person is emotionally trapped. It's easier to sink your claws into a captive. The narcissist feels dominant only when he has the upper hand over someone close, physically, emotionally or materially. His deep insecurity makes a relationship between equals impossible for him.",
+            "Provocation, a challenge or the sudden release of some new, unverified information into the room is the narcissist's way of communicating. It pulls the ground out from under you, as though a wheel had come off your car at full speed on the motorway. It weakens the other person psychologically and exposes her vulnerabilities. As long as she is vulnerable, she is easier to overpower.",
+            "It's best to learn in childhood and adolescence to speak with others as equals and to stand up for yourself in words, or by physically defending yourself if necessary. It's like getting in the habit of exercising in the morning or brushing your teeth. Psychological health, like honour, is something you protect from a young age. It's easier then to grow strong enough to keep others from trampling on your dignity.” *Don't Sleep with the Enemy",
+            "Gaslighting. Denying facts, distorting events and trying to make a woman doubt her own memory and perception.",
+            "“The words hit her like a freezing shower from head to toe. “You're the one who left it there yesterday, you idiot.”” (He had left the credit card in the shop and blamed his partner.)",
+            "“It was a vile move he had already tried on her. In psychological terms it's gaslighting, the creation of a parallel reality. Sometimes it isn't even subtle, just a brazen lie to your partner's face. You can never build a healthy relationship with a narcissist this way. The best inoculation against going back to an abuser's lair is the facts. Keep a record of what your partner does. You'll be amazed at how much you let him get away with and how he was able to toss you about like a juggler. Don't let it happen again. To yourself, you are the most precious thing in the world. A lucky few are born with a sense of their own uniqueness. The rest of us mortals discover it through what we live through.” *Don't Sleep with the Enemy",
+            "The “cold shower” or the “roller coaster.” He shocks his partner with a remark or a piece of news, then draws close as though nothing had happened. The aim is to upset her emotional balance, to provoke a powerful feeling or a deep disappointment. The wounded person becomes codependent. Her mind is easier to dominate.",
+            "Disappearing or turning up without warning",
+            "Narcissists and abusers take advantage of surprise to unsettle a partner and instil fear and uncertainty.",
+            "“Patrick first played his trick of disappearing and returning just as suddenly in that mythical city. Then the trick kept recurring, as though he had put on a cap of invisibility, taken it off and materialised again as if nothing had happened. Pushkin's sorcerer Chernomor to the life, a kidnapper of pure souls. Every time, everything inside her went cold. She would look around. Any moment now he'd appear out of nowhere and touch her shoulder. From behind. After years of living with him, she went everywhere looking over her shoulder. Once he entered the room without warning and she screamed like a character in a Hitchcock film and started hitting him, shouting, “I'm scared of you, I'm scared!” Patrick took his place in a long line of historical and literary narcissists, from Lermontov, Mr Rochester and Pechorin to Antoine de Saint-Exupéry and the many others Tanya Tank wrote about. He did not, of course, consider himself a narcissist and tried to project his disorder onto Alya.” *Don't Sleep with the Enemy",
+            "Verbal devaluation. Repeating humiliating descriptions, speaking dismissively and using words like “again,” “always” and “never” to cement a negative image of the woman.",
+            "Control (discussed in detail in the first stage). Gradual interference with everyday decisions, clothes, work, relationships with others, food and personal space.",
+            "Financial abuse (discussed in more detail in the first stage). Restricting access to money, creating material dependency and threatening to take resources away.",
+            "Financial abuse is one of the most widespread forms of manipulation. It is used mainly by men. If a woman is vulnerable, has small children and doesn't earn enough of her own, the narcissistic abuser will strike right at that sore spot. It may take the form of financial trickery, moving money out of accounts, using his partner's name and signature to take out loans or sign agreements, producing sham documents or, most simply, emptying the account and doling out money in crumbs, if at all. Financial abuse usually comes with verbal insults: “You can't do anything,” “You know nothing about life,” “You've never had to face anything real,” “You'll never earn a penny,” and other lines like these.",
+            "The only road back to yourself leads through work of any kind, education and the financial independence they bring.",
+            "What a ridiculous subject it seems, “nothing to bother about.”",
+            "For years, his look of disgust at the table left her frozen. Instead of stopping and tending to herself, the codependent partner dives deeper, hunting for recipes, sauces, appetisers and desserts. Hunting for flaws in herself.",
+            "Stop! The abuser's stomach, like his soul, is bottomless and insatiable. Empty.” *Don't Sleep with the Enemy",
+            "Erasure of identity and memory. Overlooking a woman's individuality, achievements, name, opinions and place in family life.",
+            "“A typical device of the abuser is erasure, elimination, burning something to ashes. With a few simple manoeuvres he turns the person closest to him into nothing, a blank space. For example, a father gives the children a photo album for Christmas. Dozens of family members are in it. Everyone except Mum. She falls out of orbit, like something that never existed.",
+            "Another tactic is to stop using her name. Replace it with pronouns seasoned with contempt: “She told you that. Dad didn't.” Another is to ignore instructions about giving the children nose drops or changing a nappy. The abuser does exactly the opposite. The children come back with colds and a bulging nappy that hasn't been changed in six hours. The disregard sends a clear message: “I don't give a damn about you. You no longer exist.” Treating his children's mother with contempt is typical of a narcissistic father. There is a clear purpose: erase her from their lives, diminish her in their eyes and humiliate her. It's a destructive, foolish tactic. Children make up their own minds, and with a mother who meets their needs, they won't rise to the provocation.” *Don't Sleep with the Enemy",
+            "In doing this, the abuser also harms the child psychologically, teaching the child that love can be deliberately withheld.",
+            "“Provoking a quarrel in front of the children, making a scene, lying: these are a narcissistic father's favourite tools. He never speaks respectfully about the mother. She is his chief rival. The centre of attention has shifted off his axis and onto the children, and a narcissist doesn't forgive that. He humiliates his partner with words in front of the children, diminishes their mother in their eyes and shifts all the blame and responsibility onto the weaker link. In a quarrel, choosing between the children's peace and your own righteous anger is an impossible, inhuman choice. You have to choose the children. It's a feat of balance, like walking a tightrope without a safety net, and you can fall and break like the boy made of gutta-percha. But there is no other way. When a woman gives life, she takes on responsibility for keeping a child's soul safe. Those who manage to spare their child a lifelong wound, a trauma dealt in childhood, have done something great. The soul will grow stronger and will be ready to face pain, disappointment and the deliberate malice of others. In childhood, though, that vessel is best filled with light, warmth and faith in better things. And if you are forced to choose between your children's safety and your own supposed well-being, it is better to leave the abuser at once.” *Don't Sleep with the Enemy",
+            "The ordeal of lovelessness (jealousy)",
+            "“The narcissist is fickle. He is a collector by nature. A collector of butterflies, always in pursuit of a new species. Admiring what makes a butterfly unique is not enough. He has to add the latest specimen to the collection, pin it down and put it under glass. In human relationships, this means making someone fall in love, using them and then banishing them from his life.",
+            "Empathy, compassion and moral values are reduced to zero, while darker feelings thrive. Jealousy and envy are among the strongest. To hide his jealousy, he makes his partner suffer. To muffle the envy that is always gnawing at him, he humiliates someone close by casting suspicion on them or flaunting his “victories.”” *Don't Sleep with the Enemy"
+          ],
+          "exercises": [
+            {
+              "id": "the-arsenal-of-pressure",
+              "title": "The arsenal of pressure",
+              "prompt": [
+                "Exercise 2. “The arsenal of pressure”",
+                "Make a table and fill in the forms of pressure you recognise from your own experience.",
+                "Mechanism | Specific example | Effect on me",
+                "Control | Checking my messages | Fear and tension",
+                "Devaluation | Criticising my appearance | Shame",
+                "Gaslighting* | Denying a conversation or event | Doubting my memory",
+                "Financial pressure | Restricting access to money | Dependence",
+                "Then answer these questions."
+              ],
+              "fields": [
+                {
+                  "id": "what-forms-of-pressure-recurred-most-often",
+                  "label": "What forms of pressure recurred most often?"
+                },
+                {
+                  "id": "which-had-the-greatest-effect-on-my-behaviour",
+                  "label": "Which had the greatest effect on my behaviour?"
+                },
+                {
+                  "id": "which-of-my-decisions-began-to-depend-on-my-part",
+                  "label": "Which of my decisions began to depend on my partner's reaction?"
+                },
+                {
+                  "id": "which-boundaries-were-crossed",
+                  "label": "Which boundaries were crossed?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "examining-my-own-scripts",
+          "title": "Examining my own scripts",
+          "paragraphs": [
+            "This is where the work of reclaiming your agency begins.",
+            "The need for approval",
+            "Taking responsibility for other people's emotions",
+            "Difficulty saying no",
+            "Reliance on financial or emotional support"
+          ],
+          "exercises": [
+            {
+              "id": "my-unspoken-rules",
+              "title": "My unspoken rules",
+              "prompt": [
+                "Exercise 3. “My unspoken rules”",
+                "Finish the sentences.",
+                "*Now rewrite each belief in a healthier form.",
+                "“I have the right to be myself. A healthy relationship leaves room for me to be who I am.”"
+              ],
+              "fields": [
+                {
+                  "id": "for-someone-to-love-me-i-have-to",
+                  "label": "For someone to love me, I have to…"
+                },
+                {
+                  "id": "if-someone-is-angry-that-means",
+                  "label": "If someone is angry, that means…"
+                },
+                {
+                  "id": "a-good-woman-always",
+                  "label": "A good woman always…"
+                },
+                {
+                  "id": "my-needs-can-wait-because",
+                  "label": "My needs can wait because…"
+                },
+                {
+                  "id": "for-someone-to-love-me-i-have-to-make-life-easy-",
+                  "label": "“For someone to love me, I have to make life easy for them.”"
+                },
+                {
+                  "id": "a-different-way-to-put-it",
+                  "label": "A different way to put it:"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "the-history-of-my-boundaries",
+          "title": "The history of my boundaries",
+          "paragraphs": [],
+          "exercises": [
+            {
+              "id": "the-boundary-i-crossed",
+              "title": "The boundary I crossed",
+              "prompt": [
+                "Exercise 4. “The boundary I crossed”",
+                "Draw three concentric circles.",
+                "The inner circle holds what is inviolable for you.",
+                "The middle circle holds what can be discussed and agreed on.",
+                "The outer circle holds what you are no longer willing to accept.",
+                "Then choose the three boundaries you most need to restore."
+              ],
+              "fields": [
+                {
+                  "id": "in-each-circle-consider",
+                  "label": "In each circle, consider:"
+                },
+                {
+                  "id": "your-body-and-sexuality",
+                  "label": "Your body and sexuality"
+                },
+                {
+                  "id": "relationships-with-friends-and-family",
+                  "label": "Relationships with friends and family"
+                },
+                {
+                  "id": "the-right-to-your-own-opinion",
+                  "label": "The right to your own opinion"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "facts-to-keep-you-from-being-drawn-back",
+          "title": "Facts to keep you from being drawn back",
+          "paragraphs": [
+            "“The best inoculation against going back to an abuser's lair is the facts.”"
+          ],
+          "exercises": [
+            {
+              "id": "a-record-of-what-really-happened",
+              "title": "A record of what really happened",
+              "prompt": [
+                "Exercise 5. “A record of what really happened”",
+                "This record is there to help you hold on to clarity when you begin to doubt yourself or idealise the relationship. You do not have to keep reliving the past.",
+                "Keep the materials somewhere your partner cannot access them or use them against you."
+              ],
+              "fields": [
+                {
+                  "id": "make-a-private-record-of-the-facts",
+                  "label": "Make a private record of the facts:"
+                },
+                {
+                  "id": "dates-and-circumstances",
+                  "label": "Dates and circumstances"
+                },
+                {
+                  "id": "messages-and-documents-if-it-is-safe-to-keep-the",
+                  "label": "Messages and documents, if it is safe to keep them"
+                },
+                {
+                  "id": "what-actually-followed",
+                  "label": "What actually followed"
+                },
+                {
+                  "id": "your-own-observations",
+                  "label": "Your own observations"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exit",
+      "numeral": "IV",
+      "title": "Exit Strategy",
+      "subtitle": "A safe and independent path",
+      "epigraph": null,
+      "intro": [
+        "Liberation begins with a plan you've thought through, beyond the first impulse to leave.",
+        "EXIT STRATEGY. Turn your decision into a safe plan of action.",
+        "Purpose of this stage",
+        "Awareness, acceptance and analysis can lead a woman to decide to end a destructive relationship. It takes more than a decision to leave.",
+        "For many women, leaving is complicated by having children, having no income of their own, sharing a home, immigration status, a language barrier, legal obligations and fear of their partner's response.",
+        "This is why it matters to prepare your exit carefully.",
+        "The main aim of this stage is to draw up a realistic plan for safety and for legal, financial and social independence.",
+        "If there is an immediate threat of violence, seek emergency help and find somewhere safe. The exercises can wait.",
+        "Five areas to prepare for",
+        "Legal. Documents, a lawyer, housing, rights and court matters.",
+        "Financial. Money, accounts, work and a financial cushion.",
+        "Social. Relatives, friends, support groups and specialists.",
+        "Children. Safety, psychological support, stability at school and at home.",
+        "Physical safety. What to do if you are threatened, where to go for safety and how to reach emergency help.",
+        "For women living abroad, pay particular attention to the language, local law, paperwork and opportunities to work.",
+        "The outcome is an individual, realistic plan to leave safely.",
+        "Talk your plan through with a specialist."
+      ],
+      "closing": [
+        "At the end of the fourth stage",
+        "Understands the legal questions she needs to resolve",
+        "Has assessed the financial options",
+        "Identifies where to find social support",
+        "Plans her return to professional life",
+        "N.B. An independent spirit, integrity and professional skills you keep honing are an antidote to being held captive.",
+        "The woman stops defining herself through her relationship with the abuser and begins to build a life of her own."
+      ],
+      "blocks": [
+        {
+          "id": "safety-and-physical-protection",
+          "title": "Safety and physical protection",
+          "paragraphs": [
+            "Consider these questions.",
+            "Have there been physical threats?",
+            "Does your partner threaten the children?",
+            "Does he control where you go?",
+            "Does he have access to your documents, phone and bank accounts?",
+            "Is there a risk of stalking?",
+            "Could the conflict escalate after you tell him you're leaving?"
+          ],
+          "exercises": [
+            {
+              "id": "my-safety-plan",
+              "title": "My safety plan",
+              "prompt": [
+                "Exercise 1. “My safety plan”",
+                "Fill in the details.",
+                "Keep this plan somewhere the person who poses a threat is unable to find it."
+              ],
+              "fields": [
+                {
+                  "id": "a-place-i-can-turn-to",
+                  "label": "A place I can turn to"
+                },
+                {
+                  "id": "a-person-i-can-trust",
+                  "label": "A person I can trust"
+                },
+                {
+                  "id": "where-my-documents-are",
+                  "label": "Where my documents are"
+                },
+                {
+                  "id": "how-i-can-leave-home-safely",
+                  "label": "How I can leave home safely"
+                },
+                {
+                  "id": "what-i-need-to-prepare-for-the-children",
+                  "label": "What I need to prepare for the children"
+                },
+                {
+                  "id": "how-i-can-protect-my-phone-email-and-banking-inf",
+                  "label": "How I can protect my phone, email and banking information"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "legal-strategy",
+          "title": "Legal strategy",
+          "paragraphs": [
+            "Leaving a relationship may require legal advice, especially when any of the following apply:",
+            "A mortgage or other loans",
+            "Maintenance or child support obligations",
+            "Custody and where the children will live",
+            "Immigration or paperwork issues",
+            "Threats, stalking or physical violence"
+          ],
+          "exercises": [
+            {
+              "id": "my-legal-checklist",
+              "title": "My legal checklist",
+              "prompt": [
+                "Exercise 2. “My legal checklist”",
+                "List the questions you need to resolve.",
+                "Discuss irreversible legal or financial decisions with qualified professionals before acting on this exercise."
+              ],
+              "fields": [
+                {
+                  "id": "custody-and-where-the-children-will-live",
+                  "label": "Custody and where the children will live"
+                },
+                {
+                  "id": "lawyer-or-specialist-service",
+                  "label": "Lawyer or specialist service"
+                },
+                {
+                  "id": "right-to-occupy-the-home-and-division-of-propert",
+                  "label": "Right to occupy the home and division of property"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "financial-independence",
+          "title": "Financial independence",
+          "paragraphs": [
+            "Financial dependence is often one of the main barriers to leaving.",
+            "Look at the resources actually available to you and work out what you need to live independently."
+          ],
+          "exercises": [
+            {
+              "id": "my-financial-foundation",
+              "title": "My financial foundation",
+              "prompt": [
+                "Exercise 3. “My financial foundation”",
+                "Write down the following.",
+                "Then draw up a basic budget for your first three months of independent living."
+              ],
+              "fields": [
+                {
+                  "id": "expenses-for-the-children",
+                  "label": "Expenses for the children"
+                },
+                {
+                  "id": "money-available-to-me",
+                  "label": "Money available to me"
+                },
+                {
+                  "id": "banking-arrangements-of-my-own",
+                  "label": "Banking arrangements of my own"
+                },
+                {
+                  "id": "ways-i-can-earn-money",
+                  "label": "Ways I can earn money"
+                },
+                {
+                  "id": "documents-and-supporting-evidence-i-need",
+                  "label": "Documents and supporting evidence I need"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "professional-and-social-support",
+          "title": "Professional and social support",
+          "paragraphs": [
+            "Psychological and financial independence are closely linked.",
+            "It can be especially difficult for women who have moved abroad and find themselves without the language, a profession, professional contacts or knowledge of local law."
+          ],
+          "exercises": [
+            {
+              "id": "my-map-of-resources",
+              "title": "My map of resources",
+              "prompt": [
+                "Exercise 4. “My map of resources”",
+                "Group your resources into four areas.",
+                "Professional. Education, experience, skills, certificates and languages.",
+                "Social. Friends, relatives, colleagues and communities.",
+                "Practical. Housing, transport, documents and banking arrangements.",
+                "Personal. Health, energy, ability to learn, perseverance and creativity.",
+                "Answer these questions."
+              ],
+              "fields": [
+                {
+                  "id": "what-do-i-already-have",
+                  "label": "What do I already have?"
+                },
+                {
+                  "id": "what-can-i-use-right-away",
+                  "label": "What can I use right away?"
+                },
+                {
+                  "id": "what-first-step-can-i-take",
+                  "label": "What first step can I take?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "keeping-children-emotionally-safe-in-their-nest",
+          "title": "Keeping children emotionally safe in their “nest”",
+          "paragraphs": [
+            "Children should be kept out of adult conflicts and spared being used as go-betweens or as a means of pressure.",
+            "The mother's task is to provide as much predictability, safety and emotional support as she can."
+          ],
+          "exercises": [
+            {
+              "id": "an-island-of-stability-for-my-children",
+              "title": "An island of stability for my children",
+              "prompt": [
+                "Exercise 5. “An island of stability for my children”"
+              ],
+              "fields": [
+                {
+                  "id": "which-familiar-routines-you-can-keep",
+                  "label": "Which familiar routines you can keep"
+                },
+                {
+                  "id": "which-adults-can-provide-additional-support",
+                  "label": "Which adults can provide additional support"
+                },
+                {
+                  "id": "how-to-explain-changes-without-blame-or-details-",
+                  "label": "How to explain changes without blame or details of the adult conflict"
+                },
+                {
+                  "id": "which-signs-of-anxiety-in-a-child-call-for-speci",
+                  "label": "Which signs of anxiety in a child call for specialist attention"
+                },
+                {
+                  "id": "how-to-protect-a-child-from-being-used-as-a-mess",
+                  "label": "How to protect a child from being used as a messenger between parents"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "my-plan-for-leaving",
+          "title": "My plan for leaving",
+          "paragraphs": [
+            "Make a plan for three periods.",
+            "First 72 hours. Safety, contacts, documents and urgent needs.",
+            "First 30 days. Legal advice, financial planning, housing and social support.",
+            "First 90 days. Steps towards work, a sustainable budget, organising daily life and psychological support.",
+            "Treat these time frames as a guide. Sometimes a plan has to change for safety."
+          ],
+          "exercises": []
+        }
+      ]
+    },
+    {
+      "id": "rebuilding",
+      "numeral": "V",
+      "title": "Rebuilding",
+      "subtitle": "Identity, body, voice and time",
+      "epigraph": "“A woman loses her beauty and her uniqueness alongside a narcissist. In love only with his own reflection, he gives her nothing to live on. He drinks her to the dregs. She grows dull, fades, loses the colour in her cheeks. It takes more than a year to put yourself back together and recover a sense of your own worth. In the future, psychological abuse will be punished with heavy fines, once it can be identified and proven. The narcissist always sees a speck on the sun, a bump on the smoothest surface, a crease in a freshly ironed dress, an ulterior motive in a kindness and a job half done where someone has turned herself inside out trying to do it well. The manipulator turns your whole life inside out. Only by drawing a clear boundary between her life and his can a codependent person free herself from the poison of that emotional imbalance.” *Don't Sleep with the Enemy",
+      "intro": [
+        "REBUILDING. Reclaim your name, your body, your voice, your dreams and your time. Your beauty.",
+        "“A woman loses her beauty and her uniqueness alongside a narcissist. In love only with his own reflection, he gives her nothing to live on. He drinks her to the dregs. She grows dull, fades, loses the colour in her cheeks. It takes more than a year to put yourself back together and recover a sense of your own worth. In the future, psychological abuse will be punished with heavy fines, once it can be identified and proven. The narcissist always sees a speck on the sun, a bump on the smoothest surface, a crease in a freshly ironed dress, an ulterior motive in a kindness and a job half done where someone has turned herself inside out trying to do it well. The manipulator turns your whole life inside out. Only by drawing a clear boundary between her life and his can a codependent person free herself from the poison of that emotional imbalance.” *Don't Sleep with the Enemy",
+        "I reclaim my name, my body, my voice, my dreams and my time.",
+        "This is the stage in which a woman comes back to herself.",
+        "We work on identity, self-esteem, boundaries, the body, professional skills, social ties and the ability to make decisions.",
+        "We look at the resources the woman brings: education, talents, languages, experience, earlier projects, friendships and professional contacts.",
+        "Purpose of this stage",
+        "Leaving a destructive relationship does not automatically take a woman back to the life she had before.",
+        "After sustained psychological pressure, anxiety, uncertainty, sleep problems, emotional exhaustion, trouble making decisions, distrust of others and a sense of having lost yourself can linger.",
+        "This is where rebuilding a sense of steadiness within yourself begins."
+      ],
+      "closing": [
+        "At the end of the fifth stage",
+        "Reconnects with her own identity",
+        "Regains awareness of her body",
+        "Learns to express her wishes and stand by her boundaries",
+        "Sets new rules for relationships",
+        "Reclaims dreams of her own",
+        "Begins to decide how to spend her own time",
+        "A thought to carry with you",
+        "“Get up. Take back your name, your body, your voice, your dreams and your time.”"
+      ],
+      "blocks": [
+        {
+          "id": "reclaiming-your-name-and-identity",
+          "title": "Reclaiming your name and identity",
+          "paragraphs": [
+            "When someone has long been defined by other people's judgements, she can lose her sense of what makes her an individual."
+          ],
+          "exercises": [
+            {
+              "id": "who-am-i-outside-this-relationship",
+              "title": "Who am I outside this relationship?",
+              "prompt": [
+                "Exercise 1. “Who am I outside this relationship?”",
+                "Complete the sentences.",
+                "Then list ten things you value about yourself, whatever your former partner thought."
+              ],
+              "fields": [
+                {
+                  "id": "i-ve-always-wanted-to",
+                  "label": "I've always wanted to…"
+                },
+                {
+                  "id": "i-m-no-longer-willing-to-give-up",
+                  "label": "I'm no longer willing to give up…"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reclaiming-your-body",
+          "title": "Reclaiming your body",
+          "paragraphs": [
+            "The body may stay tense for a long time after the relationship has ended.",
+            "This block is about reconnecting with your body through kindness, movement, rest and awareness."
+          ],
+          "exercises": [
+            {
+              "id": "my-body-is-my-home",
+              "title": "My body is my home",
+              "prompt": [
+                "Exercise 2. “My body is my home”",
+                "“Open your shoulders. Take a full breath. Feel the first grass pushing up through the earth after a long winter. Remember the woman you were before all this: beautiful, energetic, light on her feet.” *Don't Sleep with the Enemy",
+                "For seven days, write down the following each day.",
+                "Choose one thing you enjoy that you owe to nobody: a walk, music, dancing, swimming, tending to yourself, resting or eating something you love.",
+                "The aim is to feel that your body belongs to you again. There is no ideal shape to achieve."
+              ],
+              "fields": [
+                {
+                  "id": "how-many-hours-i-slept",
+                  "label": "How many hours I slept"
+                },
+                {
+                  "id": "how-much-energy-i-have",
+                  "label": "How much energy I have"
+                },
+                {
+                  "id": "where-i-feel-tension",
+                  "label": "Where I feel tension"
+                },
+                {
+                  "id": "what-movement-feels-good",
+                  "label": "What movement feels good"
+                },
+                {
+                  "id": "what-i-did-today-to-make-myself-comfortable",
+                  "label": "What I did today to make myself comfortable"
+                },
+                {
+                  "id": "another-practice-to-try",
+                  "label": "Another practice to try"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reclaiming-your-voice",
+          "title": "Reclaiming your voice",
+          "paragraphs": [
+            "After being put down for a long time, a woman may be afraid to speak her mind, ask for help or stand by her decisions."
+          ],
+          "exercises": [
+            {
+              "id": "my-voice-and-my-opinion",
+              "title": "My voice and my opinion",
+              "prompt": [
+                "Exercise 3. “My voice and my opinion”",
+                "Write ten sentences that begin this way.",
+                "Then practise saying short sentences aloud."
+              ],
+              "fields": [
+                {
+                  "id": "that-doesn-t-work-for-me",
+                  "label": "That doesn't work for me…"
+                },
+                {
+                  "id": "i-have-the-right-to",
+                  "label": "I have the right to…"
+                },
+                {
+                  "id": "i-am-no-longer-willing-to",
+                  "label": "I am no longer willing to…"
+                },
+                {
+                  "id": "no-that-doesn-t-work-for-me",
+                  "label": "“No, that doesn't work for me.”"
+                },
+                {
+                  "id": "i-ll-make-that-decision-myself",
+                  "label": "“I'll make that decision myself.”"
+                },
+                {
+                  "id": "i-m-not-willing-to-discuss-this-in-that-tone",
+                  "label": "“I'm not willing to discuss this in that tone.”"
+                },
+                {
+                  "id": "my-opinion-matters-too",
+                  "label": "“My opinion matters too.”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "restoring-boundaries",
+          "title": "Restoring boundaries",
+          "paragraphs": [
+            "Learn to distinguish what you need from what others expect of you."
+          ],
+          "exercises": [
+            {
+              "id": "my-new-rules",
+              "title": "My new rules",
+              "prompt": [
+                "Exercise 4. “My new rules”",
+                "List ten rules you want to live by in your relationships with other people.",
+                "I don't owe anyone an immediate answer.",
+                "I can say no without a long explanation.",
+                "My body belongs to me.",
+                "My friends and loved ones have a right to remain part of my life.",
+                "I don't have to put up with insults.",
+                "I can change my mind.",
+                "I have a right to my own space.",
+                "I am not responsible for another adult's emotions.",
+                "I choose relationships with mutual respect."
+              ],
+              "fields": [
+                {
+                  "id": "my-reflection",
+                  "label": "My reflection"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reclaiming-your-dreams",
+          "title": "Reclaiming your dreams",
+          "paragraphs": [
+            "The stolen dream syndrome",
+            "“If you feel that something was stolen from you, you aren't imagining it. Whether you plan a journey, a project, a gift or a celebration, your “partner,' your antagonist, will try to get there first, dash your hopes and do in your place the very thing you spent so long dreaming about. Steal the dream. There are two reasons for this. First, a twisted mind set on causing pain and disappointment. Second, poverty of imagination. These people cannot dream up a dazzling project or celebration of their own because they are poor in spirit and miserly at heart. They simply envy your originality and try to steal the copyright to it.” *Don't Sleep with the Enemy",
+            "Destructive relationships often swallow time you could have put into education, work, travel, creativity or personal growth."
+          ],
+          "exercises": [
+            {
+              "id": "my-unfinished-dreams",
+              "title": "My unfinished dreams",
+              "prompt": [
+                "Exercise 5. “My unfinished dreams”",
+                "Write down the following.",
+                "Choose three dreams you can bring back into your life gradually.",
+                "Name one small first step towards each."
+              ],
+              "fields": [
+                {
+                  "id": "what-did-i-want-to-learn",
+                  "label": "What did I want to learn?"
+                },
+                {
+                  "id": "where-did-i-want-to-go",
+                  "label": "Where did I want to go?"
+                },
+                {
+                  "id": "what-profession-did-i-want-to-train-for",
+                  "label": "What profession did I want to train for?"
+                },
+                {
+                  "id": "what-project-did-i-want-to-create",
+                  "label": "What project did I want to create?"
+                },
+                {
+                  "id": "what-have-i-been-putting-off-for-a-long-time",
+                  "label": "What have I been putting off for a long time?"
+                },
+                {
+                  "id": "what-way-of-life-truly-feels-like-mine",
+                  "label": "What way of life truly feels like mine?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reclaiming-your-time",
+          "title": "Reclaiming your time",
+          "paragraphs": [
+            "One of the most painful things about what you have lived through is the feeling that years of your life were lost.",
+            "This method leaves room to acknowledge that time and what it cost you. You learn to decide for yourself how to use your time again."
+          ],
+          "exercises": [
+            {
+              "id": "my-time-belongs-to-me",
+              "title": "My time belongs to me",
+              "prompt": [
+                "Exercise 6. “My time belongs to me”",
+                "Make a weekly schedule that sets aside time just for you."
+              ],
+              "fields": [
+                {
+                  "id": "how-my-time-was-spent-before",
+                  "label": "How my time was spent before"
+                },
+                {
+                  "id": "trying-to-earn-approval",
+                  "label": "Trying to earn approval"
+                },
+                {
+                  "id": "solving-other-people-s-problems",
+                  "label": "Solving other people's problems"
+                },
+                {
+                  "id": "recovering-from-emotional-shocks",
+                  "label": "Recovering from emotional shocks"
+                },
+                {
+                  "id": "how-i-want-to-spend-my-time-now",
+                  "label": "How I want to spend my time now"
+                },
+                {
+                  "id": "children-and-loved-ones",
+                  "label": "Children and loved ones"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "creation",
+      "numeral": "VI",
+      "title": "Creation",
+      "subtitle": "A personal project",
+      "epigraph": null,
+      "intro": [
+        "Purpose of this stage",
+        "The sixth stage is a distinctive part of FROM SHADOW TO SELF.",
+        "The woman can draw on her own experience, knowledge, abilities and newly reclaimed resources to make something new.",
+        "It could be a new profession, a business of her own, a book, a course, a creative project, a social initiative, a move or the fulfilment of a long-held dream.",
+        "She owes her past nothing. She is under no obligation to find a benefit in trauma or be grateful for the abuse she endured. Creating is her own free choice.",
+        "Stolen time cannot be recovered, but you can stop giving it your future.",
+        "I won't let that time become lost time in my life.",
+        "This is the innovative part of the method.",
+        "CREATION. Turn what you have lived through into a new life and something you have made yourself.",
+        "Some directions you might take",
+        "A new profession or a business of your own.",
+        "A move to another country or city.",
+        "Finishing projects you set aside long ago.",
+        "Further education and a professional qualification.",
+        "Regaining physical fitness and rebuilding your relationship with your body.",
+        "A creative project: a book, a blog, an exhibition or a community initiative.",
+        "A community project to help other women.",
+        "A new way of relating to others and an entirely different quality of life.",
+        "The woman becomes the author of her own new story."
+      ],
+      "closing": [
+        "At the end of the sixth stage",
+        "Chooses a new direction for her development",
+        "Recognises her own resources",
+        "Chooses a personal or professional goal",
+        "Creates a concrete project",
+        "Turns an idea into a plan of action",
+        "Begins to see the future as a place for possibilities of her own",
+        "You don't owe the world a gift made out of your pain. You do have the right to make something beautiful out of your life."
+      ],
+      "blocks": [
+        {
+          "id": "the-main-innovation-stage-six-creating-a-product",
+          "title": "The main innovation. Stage six, creating a product",
+          "paragraphs": [
+            "I want to pause over this idea because, to my mind, this is where your most interesting contribution as an author lies.",
+            "Conventional recovery programmes after abuse focus chiefly on the trauma and its effects, on regaining emotional stability and on returning to ordinary life.",
+            "We propose going further.",
+            "The aim goes beyond bringing back the woman she was. It is to build a new structure for her life, in which what she has lived through takes on a different meaning.",
+            "We might call this POST-TRAUMATIC CREATION, the act of creating after trauma.",
+            "The thinking behind it",
+            "I don't have to be grateful for the pain inflicted on me.",
+            "I don't have to regard abuse as a worthwhile experience.",
+            "I don't have to excuse the person who was destroying my life.",
+            "I can decide for myself what to do with what this experience has left me.",
+            "I can use the energy and time I have freed up, along with my knowledge and skills, to make something of my own.",
+            "What was part of my former life — What it might become",
+            "Financial dependence — A new profession, a business, financial independence",
+            "Social isolation — New social ties, involvement in the community",
+            "Living abroad without independence — Integration, education, a new career",
+            "Losing touch with my own body and beauty — Physical recovery, sport, care for myself",
+            "An education left unfinished — A qualification, research or professional work",
+            "Having lived through psychological abuse — A book, a creative project, an educational initiative",
+            "Lost time — A new set of goals and priorities in life",
+            "*One point matters psychologically. We must never suggest to a woman that she owes anyone something extraordinary in return for having lived through abuse. Opening a business, writing a book or helping others will appeal to some women.",
+            "Creating a product is a possibility she can choose freely.",
+            "One more principle matters here.",
+            "The woman creates the product herself. The abuser gets no authorship of her success.",
+            "“The aggressor, sensing the unlit abysses of his own soul, tries to protect himself from unforeseen turns in the plot with formal safeguards: a stamp in the passport, a church wedding, shared property. He lives under the illusion that what he has secured, material or spiritual, will remain intact and unshakeable. He counts on psychological abuse, his physical strength and his financial resources. He has no idea what natural force of rebellion lies hidden in a Woman. At the very core of her.” *Don't Sleep with the Enemy"
+          ],
+          "exercises": []
+        },
+        {
+          "id": "from-lost-time-to-my-future",
+          "title": "From lost time to my future",
+          "paragraphs": [],
+          "exercises": [
+            {
+              "id": "what-do-i-want-to-build-now",
+              "title": "What do I want to build now?",
+              "prompt": [
+                "Exercise 1. “What do I want to build now?”",
+                "Write down your answers.",
+                "Then complete the sentence."
+              ],
+              "fields": [
+                {
+                  "id": "what-am-i-unwilling-to-repeat",
+                  "label": "What am I unwilling to repeat?"
+                },
+                {
+                  "id": "what-kind-of-life-do-i-want",
+                  "label": "What kind of life do I want?"
+                },
+                {
+                  "id": "what-abilities-do-i-have",
+                  "label": "What abilities do I have?"
+                },
+                {
+                  "id": "which-qualities-have-grown-stronger-in-me",
+                  "label": "Which qualities have grown stronger in me?"
+                },
+                {
+                  "id": "what-have-i-learned-in-recent-years",
+                  "label": "What have I learned in recent years?"
+                },
+                {
+                  "id": "what-project-have-i-been-putting-off-for-a-long-",
+                  "label": "What project have I been putting off for a long time?"
+                },
+                {
+                  "id": "what-do-i-want-to-leave-behind-me",
+                  "label": "What do I want to leave behind me?"
+                },
+                {
+                  "id": "if-i-were-no-longer-afraid-to-begin-i-would",
+                  "label": "“If I were no longer afraid to begin, I would…”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "taking-stock-of-talents-and-resources",
+          "title": "Taking stock of talents and resources",
+          "paragraphs": [
+            "A woman often underestimates her own abilities, especially after years of hearing criticism.",
+            "This is the time to take stock of what you can do personally and professionally."
+          ],
+          "exercises": [
+            {
+              "id": "what-i-have-to-build-on",
+              "title": "What I have to build on",
+              "prompt": [
+                "Exercise 2. “What I have to build on”",
+                "Knowledge. Education, languages and professional expertise.",
+                "Skills. Communication, organisation, management, creativity, teaching and problem-solving.",
+                "Experience. Work, raising children, moving abroad, projects and community involvement.",
+                "Personal qualities. Perseverance, curiosity, independence, empathy and an ability to learn.",
+                "Contacts and resources. Professional circles, family, friends, communities and opportunities within reach."
+              ],
+              "fields": [
+                {
+                  "id": "finally-ask-yourself",
+                  "label": "Finally, ask yourself:"
+                },
+                {
+                  "id": "which-of-these-resources-could-be-the-foundation",
+                  "label": "Which of these resources could be the foundation for my new project?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "choosing-a-direction",
+          "title": "Choosing a direction",
+          "paragraphs": [
+            "Possible directions for CREATION",
+            "A business of my own",
+            "An educational project",
+            "A book or a method of my own",
+            "A new country or city",
+            "Finishing something I put off long ago"
+          ],
+          "exercises": [
+            {
+              "id": "three-possible-futures",
+              "title": "Three possible futures",
+              "prompt": [
+                "Exercise 3. “Three possible futures”",
+                "Imagine three versions of your life three years from now.",
+                "Choose the direction that interests you most, regardless of what others think you should choose."
+              ],
+              "fields": [
+                {
+                  "id": "scenario-a-work-what-do-i-do-where-do-i-work-wha",
+                  "label": "Scenario A — work. What do I do? Where do I work? What do I know how to do?"
+                },
+                {
+                  "id": "scenario-b-creativity-what-do-i-create-what-do-i",
+                  "label": "Scenario B — creativity. What do I create? What do I devote my free time to?"
+                },
+                {
+                  "id": "scenario-c-community-who-could-benefit-from-what",
+                  "label": "Scenario C — community. Who could benefit from what I have to offer, and how?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "creating-a-product-of-your-own",
+          "title": "Creating a product of your own",
+          "paragraphs": [
+            "This is the central exercise of the sixth stage.",
+            "The woman chooses something concrete to make from her own knowledge, talents and interests."
+          ],
+          "exercises": [
+            {
+              "id": "from-idea-to-product",
+              "title": "From idea to product",
+              "prompt": [
+                "Exercise 4. “From idea to product”",
+                "Fill in the project card."
+              ],
+              "fields": [
+                {
+                  "id": "what-my-project-aims-to-do",
+                  "label": "What my project aims to do"
+                },
+                {
+                  "id": "which-of-my-abilities-i-will-need",
+                  "label": "Which of my abilities I will need"
+                },
+                {
+                  "id": "what-resources-i-already-have",
+                  "label": "What resources I already have"
+                },
+                {
+                  "id": "what-i-ll-have-in-three-months",
+                  "label": "What I'll have in three months"
+                },
+                {
+                  "id": "an-educational-programme",
+                  "label": "An educational programme"
+                },
+                {
+                  "id": "a-professional-practice",
+                  "label": "A professional practice"
+                },
+                {
+                  "id": "a-community-project-supporting-women",
+                  "label": "A community project supporting women"
+                },
+                {
+                  "id": "a-programme-for-settling-into-life-in-another-co",
+                  "label": "A programme for settling into life in another country"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "from-idea-to-action",
+          "title": "From idea to action",
+          "paragraphs": [
+            "Divide the project into three stages.",
+            "Put the idea into words.",
+            "Identify the audience.",
+            "Look at the resources available.",
+            "Decide what first measurable result you want.",
+            "Prepare the first materials.",
+            "Make the changes needed.",
+            "Final 30 days — putting it into practice",
+            "Present the project.",
+            "Launch the service or product.",
+            "Complete the first version.",
+            "Decide on the next step."
+          ],
+          "exercises": []
+        },
+        {
+          "id": "a-new-story",
+          "title": "A new story",
+          "paragraphs": [
+            "At the end of the programme, the woman forms her own picture of the future."
+          ],
+          "exercises": [
+            {
+              "id": "a-visitor-from-the-future",
+              "title": "A visitor from the future",
+              "prompt": [
+                "Exercise 6. “A visitor from the future”",
+                "Imagine three years have passed.",
+                "You are living your own life. You have decisions, plans, relationships and professional interests of your own, and space to grow.",
+                "Write a letter to the woman you are today.",
+                "End the letter with these words."
+              ],
+              "fields": [
+                {
+                  "id": "what-have-you-managed-to-create",
+                  "label": "What have you managed to create?"
+                },
+                {
+                  "id": "which-decisions-mattered-most",
+                  "label": "Which decisions mattered most?"
+                },
+                {
+                  "id": "what-will-you-no-longer-let-anyone-do-to-you",
+                  "label": "What will you no longer let anyone do to you?"
+                },
+                {
+                  "id": "what-are-you-proud-of",
+                  "label": "What are you proud of?"
+                },
+                {
+                  "id": "what-does-your-everyday-life-look-like-now",
+                  "label": "What does your everyday life look like now?"
+                },
+                {
+                  "id": "i-no-longer-live-in-the-shadow-of-someone-else-s",
+                  "label": "“I no longer live in the shadow of someone else's identity. I am creating my own story.”"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

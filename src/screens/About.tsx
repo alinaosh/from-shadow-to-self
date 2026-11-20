@@ -10,7 +10,7 @@ export function About() {
       <Text style={styles.title}>The method</Text>
       <Ornament />
       <Text style={styles.note}>
-        The chapters that follow are the author’s English workbook. The buttons, the map and the lanterns are the frame around them.
+        The chapters that follow are the author’s English workbook. The mirror, the map and the marks are the frame around them.
       </Text>
       <Prose paragraphs={workbook.intro} />
     </Screen>

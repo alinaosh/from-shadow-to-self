@@ -33,7 +33,7 @@ export function Project() {
       <Text style={styles.title}>Something of your own</Text>
       <Ornament />
       <Text style={styles.lead}>
-        Creation is the sixth shore. These pages turn what you lived into a direction, not a verdict on the years.
+        Creation is the sixth part of the method. These pages turn what you lived into a direction, not a verdict on the years.
       </Text>
       <Text style={styles.motion}>
         {filled === 0

@@ -1,6 +1,6 @@
 # From Shadow to Self
 
-A private workbook for adult women, from Anastasia Zorina’s method: six shores from awakening to a project of one’s own. The first build is the iPhone app. The same Expo project can later open on Android.
+A private workbook for adult women, from Anastasia Zorina’s method: six parts, from awakening to a project of one’s own. The first build is the iPhone app. The same Expo project can later open on Android.
 
 ## Run it on an iPhone
 
@@ -17,16 +17,16 @@ npm run web
 
 ## What the first version does
 
-1. **Where am I.** Five questions suggest a shore. They do not diagnose, rank, or lock any chapter.
+1. **Where am I.** Five questions suggest a place to begin. They do not diagnose, rank, or lock any chapter.
 2. **The book.** Six stages, the author’s chapters, and the exercises, kept on the phone.
 3. **Journal.** Entries, letters, and insights.
 4. **Personal project.** A project card, a 90-day plan, and the Creation chapters.
 5. **Quiet.** Covers the book with a shopping note. It does not hide the icon or erase anything.
 6. **A door code and erase.** Optional. The code is not full encryption.
 
-## Lanterns
+## The glass
 
-A lantern lights when a page on that shore has words in it. There is no streak, no score for healing, and no penalty for leaving. The thin bar on the project screen counts project pages only.
+A gilt mark appears when a page has words in it. There is no streak, no score for healing, and no penalty for leaving. The thin bar on the project screen counts project pages only. The opening image is a woman and her mirror.
 
 ## Texts
 

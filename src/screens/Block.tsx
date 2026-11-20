@@ -76,7 +76,7 @@ function ExerciseCard({
       ))}
       <Text style={styles.kept}>
         {kept
-          ? "A pearl rests on this shore. It stays until you erase it."
+          ? "The glass keeps this page. It stays until you erase it."
           : "These lines stay on this phone as you write. Leaving them blank is allowed."}
       </Text>
     </View>

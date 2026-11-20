@@ -5,7 +5,7 @@ import { useShore, useStore } from "../store";
 import { colors, fonts } from "../theme";
 import { Button, Ornament, QuietLink, Screen } from "../ui";
 
-const hero = require("../../assets/hero-shore.jpg");
+const hero = require("../../assets/hero-mirror.jpg");
 
 export function Home() {
   const nav = useNav();
@@ -46,7 +46,7 @@ export function Home() {
       )}
 
       <View style={styles.shoreHead}>
-        <Text style={styles.section}>Lanterns on the shore</Text>
+        <Text style={styles.section}>Marks in the glass</Text>
         <Text style={styles.shoreCount}>
           {shore.total === 0
             ? "Nothing is kept until you choose to keep a page."
@@ -61,14 +61,14 @@ export function Home() {
           const lit = stage ? shore.byStage[stage.id] > 0 : false;
           return (
             <View key={numeral} style={styles.lantern}>
-              <View style={[styles.flame, lit && styles.flameLit]} />
+              <View style={[styles.glass, lit && styles.glassLit]} />
               <Text style={styles.lanternNum}>{numeral}</Text>
             </View>
           );
         })}
       </View>
       <Text style={styles.sea}>
-        The sea does not keep score. A lantern lights when you keep a page on that shore. Missing a day changes nothing.
+        The mirror does not keep score. A mark appears when you keep a page. A missed day changes nothing.
       </Text>
 
       <View style={styles.tiles}>
@@ -97,11 +97,14 @@ function Tile({ label, detail, onPress }: { label: string; detail: string; onPre
 
 const styles = StyleSheet.create({
   hero: {
-    width: "100%",
-    height: 280,
-    borderRadius: 22,
+    width: "78%",
+    alignSelf: "center",
+    height: 340,
+    borderRadius: 170,
+    borderWidth: 2,
+    borderColor: colors.gold,
     marginBottom: 16,
-    backgroundColor: colors.sea,
+    backgroundColor: colors.seaDeep,
   },
   kicker: { fontFamily: fonts.bodyItalic, color: colors.gold, fontSize: 13 },
   title: { fontFamily: fonts.display, fontSize: 40, lineHeight: 44, color: colors.seaDeep },
@@ -129,15 +132,15 @@ const styles = StyleSheet.create({
   shoreCount: { fontFamily: fonts.bodyItalic, color: colors.inkSoft, fontSize: 13 },
   lanterns: { flexDirection: "row", justifyContent: "space-between", marginBottom: 10 },
   lantern: { alignItems: "center", gap: 6 },
-  flame: {
-    width: 16,
-    height: 16,
-    borderRadius: 8,
-    borderWidth: 1,
+  glass: {
+    width: 14,
+    height: 18,
+    borderRadius: 9,
+    borderWidth: 1.5,
     borderColor: colors.gold,
     backgroundColor: "transparent",
   },
-  flameLit: { backgroundColor: colors.gold, borderColor: colors.gold },
+  glassLit: { backgroundColor: colors.gold, borderColor: colors.gold },
   lanternNum: { fontFamily: fonts.display, color: colors.inkSoft, fontSize: 14 },
   sea: { fontFamily: fonts.bodyItalic, color: colors.inkSoft, fontSize: 13, lineHeight: 20, marginBottom: 18 },
   tiles: { flexDirection: "row", gap: 8 },

@@ -12,7 +12,7 @@ export function StageScreen({ stageId }: { stageId: string }) {
   if (!stage) {
     return (
       <Screen back>
-        <Text style={styles.title}>This shore is missing.</Text>
+        <Text style={styles.title}>This chapter is missing.</Text>
       </Screen>
     );
   }
@@ -44,7 +44,7 @@ export function StageScreen({ stageId }: { stageId: string }) {
       })}
       {stage.closing.length ? (
         <View style={styles.closing}>
-          <Text style={styles.section}>By the end of this shore</Text>
+          <Text style={styles.section}>By the end of this chapter</Text>
           <Text style={styles.closingNote}>
             These are invitations, not tasks you must finish.
           </Text>
@@ -53,7 +53,7 @@ export function StageScreen({ stageId }: { stageId: string }) {
       ) : null}
       <Text style={styles.kept}>
         {shore.byStage[stage.id]
-          ? `${shore.byStage[stage.id]} pages kept on this shore.`
+          ? `${shore.byStage[stage.id]} pages kept in this chapter.`
           : "No pages kept here yet."}
       </Text>
     </Screen>

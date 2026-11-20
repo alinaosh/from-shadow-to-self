@@ -239,12 +239,12 @@ function Result({
       ) : null}
       {!canNamePattern ? (
         <Text style={styles.aside}>
-          Awakening is there whenever the picture blurs. You can open it without leaving this shore.
+          Awakening is there whenever the picture blurs. You can open it without leaving the place you chose.
         </Text>
       ) : null}
       {selfBlame ? (
         <Text style={styles.aside}>
-          If self-blame is loud, Acceptance is a kind place to sit. It does not replace the shore you chose.
+          If self-blame is loud, Acceptance is a kind place to sit. It does not replace the place you chose.
         </Text>
       ) : null}
       {alreadyCreating ? (
@@ -252,7 +252,7 @@ function Result({
           Creation stays open. Making something of your own can begin before every earlier page is finished.
         </Text>
       ) : null}
-      <Text style={styles.choose}>You may choose another shore.</Text>
+      <Text style={styles.choose}>You may choose another place.</Text>
       <View style={styles.shores}>
         {workbook.stages.map((item) => {
           const active = item.id === shoreId;

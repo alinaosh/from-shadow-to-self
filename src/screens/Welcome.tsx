@@ -4,7 +4,7 @@ import { useStore } from "../store";
 import { colors, fonts } from "../theme";
 import { Button, Ornament, QuietLink, Screen } from "../ui";
 
-const hero = require("../../assets/hero-shore.jpg");
+const hero = require("../../assets/hero-mirror.jpg");
 
 export function Welcome() {
   const nav = useNav();
@@ -42,11 +42,14 @@ export function Welcome() {
 
 const styles = StyleSheet.create({
   hero: {
-    width: "100%",
-    height: 390,
-    borderRadius: 22,
+    width: "88%",
+    alignSelf: "center",
+    height: 460,
+    borderRadius: 230,
+    borderWidth: 2,
+    borderColor: colors.gold,
     marginBottom: 18,
-    backgroundColor: colors.sea,
+    backgroundColor: colors.seaDeep,
   },
   kicker: {
     fontFamily: fonts.bodyItalic,

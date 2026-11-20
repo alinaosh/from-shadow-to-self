@@ -14,10 +14,10 @@ export function Map() {
   return (
     <Screen>
       <Text style={styles.kicker}>My recovery map</Text>
-      <Text style={styles.title}>Six shores</Text>
+      <Text style={styles.title}>The map</Text>
       <Ornament />
       <Text style={styles.lead}>
-        Walk in any order. A lit lantern means you kept a page there. It is not a rank, and it does not expire.
+        Walk in any order. A gilt mark means you kept a page there. It is not a rank, and it does not expire.
       </Text>
       {workbook.stages.map((stage, index) => {
         const kept = shore.byStage[stage.id] ?? 0;
@@ -55,9 +55,9 @@ const styles = StyleSheet.create({
   row: { flexDirection: "row", gap: 12 },
   rail: { width: 22, alignItems: "center" },
   dot: {
-    width: 14,
-    height: 14,
-    borderRadius: 7,
+    width: 12,
+    height: 16,
+    borderRadius: 8,
     borderWidth: 1.5,
     borderColor: colors.gold,
     backgroundColor: colors.ivory,

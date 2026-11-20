@@ -15,7 +15,7 @@ export function Workbook() {
       <Text style={styles.title}>The book</Text>
       <Ornament />
       <Text style={styles.lead}>
-        Each shore holds the author’s chapters and the exercises that belong to them. Your answers stay on this phone.
+        Each part holds the author’s chapters and the exercises that belong to them. Your answers stay on this phone.
       </Text>
       {workbook.stages.map((stage) => (
         <Pressable

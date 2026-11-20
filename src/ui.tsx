@@ -41,7 +41,7 @@ export function Ornament() {
   return (
     <View style={styles.ornament}>
       <View style={styles.ornamentLine} />
-      <Text style={styles.ornamentMark}>❦</Text>
+      <View style={styles.mirrorMark} />
       <View style={styles.ornamentLine} />
     </View>
   );
@@ -231,8 +231,14 @@ const styles = StyleSheet.create({
     gap: 10,
     marginVertical: 14,
   },
-  ornamentLine: { flex: 1, height: 1, backgroundColor: colors.line },
-  ornamentMark: { color: colors.rose, fontSize: 16 },
+  ornamentLine: { flex: 1, height: 1, backgroundColor: colors.gold },
+  mirrorMark: {
+    width: 12,
+    height: 16,
+    borderRadius: 8,
+    borderWidth: 1.5,
+    borderColor: colors.gold,
+  },
   button: {
     backgroundColor: colors.rose,
     borderRadius: 28,

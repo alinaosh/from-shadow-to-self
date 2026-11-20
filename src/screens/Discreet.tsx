@@ -12,7 +12,7 @@ export function Discreet() {
       <View style={styles.head}>
         <Text style={styles.day}>Saturday</Text>
         <Pressable accessibilityRole="button" accessibilityLabel="Return" onPress={nav.back} hitSlop={12}>
-          <Text style={styles.flower}>❀</Text>
+          <Text style={styles.flower}>○</Text>
         </Pressable>
       </View>
       <Text style={styles.note}>Notes</Text>
@@ -21,7 +21,7 @@ export function Discreet() {
           ○  {line}
         </Text>
       ))}
-      <Text style={styles.hint}>Tap the flower when you are alone.</Text>
+      <Text style={styles.hint}>Tap the mark when you are alone.</Text>
     </View>
   );
 }

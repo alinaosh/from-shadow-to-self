@@ -1,25 +1,15 @@
 import { useState } from "react";
 import { Pressable, StyleSheet, Text, TextInput, View } from "react-native";
+import { useI18n } from "../i18n";
 import { useStore, type JournalEntry, type JournalKind, type Mood } from "../store";
 import { colors, fonts } from "../theme";
 import { Button, Ornament, Screen } from "../ui";
 
-const kinds: { id: JournalKind; label: string }[] = [
-  { id: "entry", label: "Entries" },
-  { id: "letter", label: "Letters" },
-  { id: "insight", label: "Insights" },
-];
-
-const moods: { id: Mood; label: string }[] = [
-  { id: "calm", label: "Calm" },
-  { id: "heavy", label: "Heavy" },
-  { id: "angry", label: "Angry" },
-  { id: "hopeful", label: "Hopeful" },
-  { id: "numb", label: "Numb" },
-  { id: "tender", label: "Tender" },
-];
+const kindIds: JournalKind[] = ["entry", "letter", "insight"];
+const moodIds: Mood[] = ["calm", "heavy", "angry", "hopeful", "numb", "tender"];
 
 export function Journal() {
+  const { lang, t } = useI18n();
   const { data, saveJournal, removeJournal } = useStore();
   const [kind, setKind] = useState<JournalKind>("entry");
   const [editing, setEditing] = useState<JournalEntry | null>(null);
@@ -27,15 +17,16 @@ export function Journal() {
 
   return (
     <Screen>
-      <Text style={styles.kicker}>My journal</Text>
-      <Text style={styles.title}>Private pages</Text>
+      <Text style={styles.kicker}>{t.journal.kicker}</Text>
+      <Text style={styles.title}>{t.journal.title}</Text>
       <Ornament />
       <View style={styles.tabs}>
-        {kinds.map((item) => {
-          const active = item.id === kind;
+        {kindIds.map((id) => {
+          const active = id === kind;
+          const label = id === "entry" ? t.journal.entries : id === "letter" ? t.journal.letters : t.journal.insights;
           return (
-            <Pressable accessibilityRole="button" key={item.id} onPress={() => setKind(item.id)} style={[styles.tab, active && styles.tabOn]}>
-              <Text style={[styles.tabText, active && styles.tabTextOn]}>{item.label}</Text>
+            <Pressable accessibilityRole="button" key={id} onPress={() => setKind(id)} style={[styles.tab, active && styles.tabOn]}>
+              <Text style={[styles.tabText, active && styles.tabTextOn]}>{label}</Text>
             </Pressable>
           );
         })}
@@ -53,7 +44,7 @@ export function Journal() {
         />
       ) : (
         <Button
-          label={kind === "letter" ? "Write a letter" : kind === "insight" ? "Keep an insight" : "New entry"}
+          label={kind === "letter" ? t.journal.writeLetter : kind === "insight" ? t.journal.keepInsight : t.journal.newEntry}
           onPress={() =>
             setEditing({
               id: `${Date.now()}`,
@@ -70,23 +61,21 @@ export function Journal() {
       <View style={{ height: 16 }} />
       {visible.length === 0 && !editing ? (
         <Text style={styles.empty}>
-          {kind === "letter"
-            ? "A letter to yourself, or to the woman you are becoming, can wait here."
-            : "Nothing is kept in this drawer yet."}
+          {kind === "letter" ? t.journal.letterEmpty : t.journal.empty}
         </Text>
       ) : null}
       {visible.map((entry) => (
         <Pressable key={entry.id} onPress={() => setEditing(entry)} style={styles.card}>
-          <Text style={styles.cardTitle}>{entry.title.trim() || "Untitled"}</Text>
+          <Text style={styles.cardTitle}>{entry.title.trim() || t.journal.untitled}</Text>
           <Text style={styles.cardMeta}>
-            {new Date(entry.createdAt).toLocaleDateString()}
-            {entry.mood ? `  ·  ${entry.mood}` : ""}
+            {new Date(entry.createdAt).toLocaleDateString(lang === "ru" ? "ru-RU" : "en-GB")}
+            {entry.mood ? `  ·  ${t.journal.moods[entry.mood]}` : ""}
           </Text>
           <Text style={styles.cardBody} numberOfLines={4}>
             {entry.body}
           </Text>
           <Pressable onPress={() => removeJournal(entry.id)} hitSlop={8}>
-            <Text style={styles.delete}>Remove this page</Text>
+            <Text style={styles.delete}>{t.journal.remove}</Text>
           </Pressable>
         </Pressable>
       ))}
@@ -105,26 +94,27 @@ function Editor({
   onSave: () => void;
   onCancel: () => void;
 }) {
+  const { t } = useI18n();
   return (
     <View style={styles.editor}>
       <TextInput
         value={entry.title}
         onChangeText={(title) => onChange({ ...entry, title })}
-        placeholder={entry.kind === "letter" ? "Letter title" : "Title, if you want one"}
+        placeholder={entry.kind === "letter" ? t.journal.letterTitle : t.journal.titleOptional}
         placeholderTextColor="#B7A394"
         style={styles.titleInput}
       />
       <View style={styles.moods}>
-        {moods.map((mood) => {
-          const active = entry.mood === mood.id;
+        {moodIds.map((id) => {
+          const active = entry.mood === id;
           return (
             <Pressable
               accessibilityRole="button"
-              key={mood.id}
-              onPress={() => onChange({ ...entry, mood: active ? null : mood.id })}
+              key={id}
+              onPress={() => onChange({ ...entry, mood: active ? null : id })}
               style={[styles.mood, active && styles.moodOn]}
             >
-              <Text style={[styles.moodText, active && styles.moodTextOn]}>{mood.label}</Text>
+              <Text style={[styles.moodText, active && styles.moodTextOn]}>{t.journal.moods[id]}</Text>
             </Pressable>
           );
         })}
@@ -132,15 +122,15 @@ function Editor({
       <TextInput
         value={entry.body}
         onChangeText={(body) => onChange({ ...entry, body })}
-        placeholder="Write freely."
+        placeholder={t.journal.freely}
         placeholderTextColor="#B7A394"
         multiline
         textAlignVertical="top"
         style={styles.bodyInput}
       />
-      <Button label="Keep this page" onPress={onSave} />
+      <Button label={t.journal.keep} onPress={onSave} />
       <Pressable onPress={onCancel} style={{ alignItems: "center", marginTop: 10 }}>
-        <Text style={styles.delete}>Close without a new copy</Text>
+        <Text style={styles.delete}>{t.journal.close}</Text>
       </Pressable>
     </View>
   );

@@ -1,5 +1,5 @@
 import { Pressable, StyleSheet, Text, View } from "react-native";
-import { workbook } from "../content";
+import { useI18n } from "../i18n";
 import { useNav } from "../nav";
 import { useShore } from "../store";
 import { colors, fonts } from "../theme";
@@ -7,17 +7,16 @@ import { Ornament, Screen } from "../ui";
 
 export function Workbook() {
   const nav = useNav();
+  const { t, book } = useI18n();
   const shore = useShore();
 
   return (
     <Screen>
-      <Text style={styles.kicker}>Interactive workbook</Text>
-      <Text style={styles.title}>The book</Text>
+      <Text style={styles.kicker}>{t.practice.kicker}</Text>
+      <Text style={styles.title}>{t.practice.title}</Text>
       <Ornament />
-      <Text style={styles.lead}>
-        Each part holds the author’s chapters and the exercises that belong to them. Your answers stay on this phone.
-      </Text>
-      {workbook.stages.map((stage) => (
+      <Text style={styles.lead}>{t.practice.lead}</Text>
+      {book.stages.map((stage) => (
         <Pressable
           key={stage.id}
           accessibilityRole="button"
@@ -25,11 +24,11 @@ export function Workbook() {
           style={styles.row}
         >
           <View>
-            <Text style={styles.numeral}>Stage {stage.numeral}</Text>
+            <Text style={styles.numeral}>{t.practice.stage(stage.numeral)}</Text>
             <Text style={styles.name}>{stage.title}</Text>
             <Text style={styles.sub}>
-              {stage.blocks.length} chapters
-              {shore.byStage[stage.id] ? `  ·  ${shore.byStage[stage.id]} kept` : ""}
+              {t.practice.practices(stage.blocks.length)}
+              {shore.byStage[stage.id] ? `  ·  ${t.practice.written(shore.byStage[stage.id])}` : ""}
             </Text>
           </View>
           <Text style={styles.chevron}>›</Text>

@@ -47,8 +47,18 @@ export type ProjectCard = {
 
 type Answer = { fields: Record<string, string>; updatedAt: string };
 
+export type Lang = "ru" | "en";
+
+function initialLang(): Lang {
+  const code = typeof navigator !== "undefined" ? navigator.language : "";
+  return code.toLowerCase().startsWith("ru") ? "ru" : "en";
+}
+
 export type Data = {
   welcomeSeen: boolean;
+  tutorialSeen: boolean;
+  openingSeen: boolean;
+  lang: Lang;
   assessment: Assessment | null;
   answers: Record<string, Answer>;
   journal: JournalEntry[];
@@ -69,6 +79,9 @@ const emptyProject = (): ProjectCard => ({
 
 export const emptyData = (): Data => ({
   welcomeSeen: false,
+  tutorialSeen: false,
+  openingSeen: false,
+  lang: "en",
   assessment: null,
   answers: {},
   journal: [],
@@ -81,6 +94,9 @@ type StoreValue = {
   data: Data;
   unlocked: boolean;
   setWelcomeSeen: () => void;
+  setTutorialSeen: () => void;
+  setOpeningSeen: () => void;
+  setLang: (lang: Lang) => void;
   saveAssessment: (assessment: Assessment) => void;
   setAnswerField: (key: string, fieldId: string, value: string) => void;
   saveJournal: (entry: JournalEntry) => void;
@@ -109,11 +125,16 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     AsyncStorage.getItem(STORAGE_KEY)
       .then((raw) => {
         if (!alive) return;
+        if (!raw) {
+          setData((prev) => ({ ...prev, lang: initialLang() }));
+          return;
+        }
         if (raw) {
           const parsed = JSON.parse(raw) as Partial<Data>;
           const next: Data = {
             ...emptyData(),
             ...parsed,
+            lang: parsed.lang === "ru" || parsed.lang === "en" ? parsed.lang : initialLang(),
             project: { ...emptyProject(), ...parsed.project },
             answers: parsed.answers ?? {},
             journal: parsed.journal ?? [],
@@ -142,6 +163,10 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       data,
       unlocked,
       setWelcomeSeen: () => setData((prev) => ({ ...prev, welcomeSeen: true })),
+      setTutorialSeen: () => setData((prev) => ({ ...prev, tutorialSeen: true })),
+      setOpeningSeen: () =>
+        setData((prev) => ({ ...prev, openingSeen: true, tutorialSeen: true, welcomeSeen: true })),
+      setLang: (lang) => setData((prev) => ({ ...prev, lang })),
       saveAssessment: (assessment) =>
         setData((prev) => ({ ...prev, assessment, welcomeSeen: true })),
       setAnswerField: (key, fieldId, fieldValue) =>
@@ -189,7 +214,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
         if (data.pinHash) setUnlocked(false);
       },
       erase: () => {
-        setData(emptyData());
+        setData((prev) => ({ ...emptyData(), lang: prev.lang }));
         setUnlocked(true);
       },
     }),

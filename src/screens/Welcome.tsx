@@ -1,87 +1,132 @@
-import { Image, StyleSheet, Text, View } from "react-native";
+import { useState } from "react";
+import { ScrollView, StyleSheet, Text, View } from "react-native";
+import { useI18n } from "../i18n";
 import { useNav } from "../nav";
-import { useStore } from "../store";
 import { colors, fonts } from "../theme";
-import { Button, Ornament, QuietLink, Screen } from "../ui";
+import { Button, mirrorFrameHeight, Ornament, QuietLink, Screen, useContentWidth, useFoldHeight, WideMirror } from "../ui";
 
-const hero = require("../../assets/hero-mirror.jpg");
+const BRAND_H = 38;
+const FRAME_GAP = 10;
+const WINDOW_GAP = 8;
+const KICKER_H = 30;
+const TITLE_H = 92;
+const ORNAMENT_H = 44;
+const BUTTON_H = 52;
+const SKIP_H = 46;
+const ACTIONS_H = BUTTON_H + SKIP_H;
+const CARD_CHROME = KICKER_H + TITLE_H + ORNAMENT_H + ACTIONS_H;
+
+let rememberedStep = 0;
 
 export function Welcome() {
   const nav = useNav();
-  const { setWelcomeSeen } = useStore();
-
-  const enter = (route: "assessment" | "map") => {
-    setWelcomeSeen();
-    nav.reset(route === "assessment" ? { name: "assessment" } : { name: "map" });
+  const { t } = useI18n();
+  const steps = t.welcome.steps;
+  const [step, setStep] = useState(() =>
+    rememberedStep >= 0 && rememberedStep < steps.length ? rememberedStep : 0,
+  );
+  const fold = useFoldHeight(false);
+  const frameH = mirrorFrameHeight(useContentWidth());
+  const mastH = frameH + FRAME_GAP + BRAND_H;
+  const columnH = Math.max(540, fold - 36);
+  const windowH = columnH - mastH - WINDOW_GAP;
+  const bodyH = windowH - CARD_CHROME;
+  const go = (next: number) => {
+    rememberedStep = next;
+    setStep(next);
   };
 
+  const finish = () => {
+    rememberedStep = 0;
+    nav.reset({ name: "home" });
+  };
+
+  const card = steps[step] ?? steps[0];
   return (
     <Screen tab={false}>
-      <Image source={hero} style={styles.hero} resizeMode="cover" />
-      <Text style={styles.kicker}>An original method by Anastasia Zorina</Text>
-      <Text style={styles.title}>From Shadow{"\n"}to Self</Text>
-      <Ornament />
-      <Text style={styles.lead}>
-        A journey from pain to freedom, from survival to creation. For adult women.
-      </Text>
-      <Text style={styles.body}>
-        Before the book, one quiet question: where are you standing? This is not a
-        diagnosis. It only chooses a place to open the pages. You may begin anywhere.
-      </Text>
-      <View style={styles.actions}>
-        <Button label="Find where I am" onPress={() => enter("assessment")} />
-        <QuietLink label="I already know — open the map" onPress={() => enter("map")} />
+      <View style={[styles.column, { height: columnH }]}>
+        <View style={[styles.mast, { height: mastH }]}>
+          <WideMirror height={frameH} style={styles.frameSlot} />
+          <Text style={styles.brand} numberOfLines={1}>
+            {t.brand}
+          </Text>
+        </View>
+        <View style={[styles.window, { height: windowH }]}>
+          <View style={styles.kickerSlot}>
+            {card.kicker ? (
+              <Text style={styles.kicker} numberOfLines={1}>
+                {card.kicker}
+              </Text>
+            ) : null}
+          </View>
+          <Text style={styles.title} numberOfLines={2}>
+            {card.title}
+          </Text>
+          <View style={styles.ornamentSlot}>
+            <Ornament />
+          </View>
+          <ScrollView
+            style={{ height: bodyH }}
+            contentContainerStyle={styles.bodyContent}
+            nestedScrollEnabled
+            showsVerticalScrollIndicator
+          >
+            <Text style={styles.body}>{card.body}</Text>
+          </ScrollView>
+          <View style={styles.actions}>
+            <View style={styles.buttonSlot}>
+              <Button
+                label={step === steps.length - 1 ? t.welcome.continue : t.welcome.next}
+                onPress={() => (step === steps.length - 1 ? finish() : go(step + 1))}
+              />
+            </View>
+            <View style={styles.skip}>
+              <QuietLink label={t.welcome.skip} onPress={finish} />
+            </View>
+          </View>
+        </View>
       </View>
-      <Text style={styles.footer}>
-        A private workbook. Not therapy, and not emergency help. If you are in danger,
-        contact your local emergency number.
-      </Text>
     </Screen>
   );
 }
 
 const styles = StyleSheet.create({
-  hero: {
-    width: "88%",
-    alignSelf: "center",
-    height: 460,
-    borderRadius: 230,
-    borderWidth: 2,
-    borderColor: colors.gold,
-    marginBottom: 18,
-    backgroundColor: colors.seaDeep,
+  column: { justifyContent: "flex-start", overflow: "hidden" },
+  mast: { alignItems: "stretch", overflow: "hidden" },
+  frameSlot: { marginBottom: FRAME_GAP },
+  brand: {
+    fontFamily: fonts.display,
+    fontSize: 34,
+    lineHeight: BRAND_H,
+    height: BRAND_H,
+    color: colors.seaDeep,
+    textAlign: "center",
   },
+  window: { marginTop: WINDOW_GAP, overflow: "hidden" },
+  kickerSlot: { height: 22, justifyContent: "flex-end", marginBottom: 8, overflow: "hidden" },
   kicker: {
     fontFamily: fonts.bodyItalic,
     color: colors.gold,
     fontSize: 13,
-    marginBottom: 8,
+    lineHeight: 18,
   },
   title: {
     fontFamily: fonts.display,
-    fontSize: 48,
-    lineHeight: 50,
+    fontSize: 42,
+    lineHeight: 46,
+    height: TITLE_H,
     color: colors.seaDeep,
+    overflow: "hidden",
   },
-  lead: {
-    fontFamily: fonts.displayItalic,
-    fontSize: 22,
-    lineHeight: 30,
-    color: colors.ink,
-    marginBottom: 12,
-  },
+  ornamentSlot: { height: ORNAMENT_H, overflow: "hidden" },
+  bodyContent: { paddingBottom: 8 },
   body: {
     fontFamily: fonts.body,
-    fontSize: 15,
-    lineHeight: 25,
+    fontSize: 16,
+    lineHeight: 26,
     color: colors.inkSoft,
   },
-  actions: { marginTop: 22, gap: 16, alignItems: "center" },
-  footer: {
-    marginTop: 28,
-    fontFamily: fonts.bodyItalic,
-    fontSize: 12,
-    lineHeight: 19,
-    color: colors.gold,
-  },
+  actions: { height: ACTIONS_H, overflow: "hidden" },
+  buttonSlot: { height: BUTTON_H, overflow: "hidden", justifyContent: "center" },
+  skip: { alignItems: "center", marginTop: 14, height: 32, overflow: "hidden" },
 });

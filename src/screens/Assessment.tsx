@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
-import { stageById, workbook } from "../content";
+import { stageById } from "../content";
+import { useI18n } from "../i18n";
 import { useNav } from "../nav";
 import { useStore, type Assessment as AssessmentRecord } from "../store";
 import { colors, fonts } from "../theme";
@@ -8,35 +9,11 @@ import { Button, Ornament, Screen } from "../ui";
 
 type Safety = AssessmentRecord["safety"];
 
-const sentences: { id: string; text: string }[] = [
-  {
-    id: "awakening",
-    text: "I am beginning to see that something is wrong, and the picture still blurs.",
-  },
-  {
-    id: "acceptance",
-    text: "I know what happened, and I am learning to stop blaming myself for it.",
-  },
-  {
-    id: "analysis",
-    text: "I want to understand the cycle, the pressure, and where my boundaries were.",
-  },
-  {
-    id: "exit",
-    text: "I need a plan for safety, money, housing, work, or the children.",
-  },
-  {
-    id: "rebuilding",
-    text: "I am finding my name, my body, my voice and my time again.",
-  },
-  {
-    id: "creation",
-    text: "I am ready to make something of my own from what I lived.",
-  },
-];
+const sentenceIds = ["awakening", "acceptance", "analysis", "exit", "rebuilding", "creation"];
 
 export function Assessment() {
   const nav = useNav();
+  const { t } = useI18n();
   const { saveAssessment } = useStore();
   const [step, setStep] = useState(0);
   const [safety, setSafety] = useState<Safety | null>(null);
@@ -69,20 +46,18 @@ export function Assessment() {
 
   return (
     <Screen tab={false} back>
-      <Text style={styles.kicker}>A place to begin</Text>
-      <Text style={styles.title}>Where am I?</Text>
+      <Text style={styles.kicker}>{t.assessment.kicker}</Text>
+      <Text style={styles.title}>{t.assessment.title}</Text>
       <Ornament />
-      {step < 5 ? (
-        <Text style={styles.step}>Question {step + 1} of 5</Text>
-      ) : null}
+      {step < 5 ? <Text style={styles.step}>{t.assessment.step(step + 1)}</Text> : null}
 
       {step === 0 ? (
         <Question
-          prompt="Right now, how safe do you feel? There is no wrong answer."
+          prompt={t.assessment.q1}
           options={[
-            ["steady", "I am not afraid for my safety today."],
-            ["unsure", "I am unsure."],
-            ["afraid", "I am afraid for myself, or for a child."],
+            ["steady", t.assessment.steady],
+            ["unsure", t.assessment.unsure],
+            ["afraid", t.assessment.afraid],
           ]}
           selected={safety}
           onSelect={(value) => {
@@ -94,8 +69,8 @@ export function Assessment() {
 
       {step === 1 ? (
         <Question
-          prompt="Which sentence is the truest today? This does not rank you."
-          options={sentences.map((item) => [item.id, item.text])}
+          prompt={t.assessment.q2}
+          options={sentenceIds.map((id, index) => [id, t.assessment.sentences[index]])}
           selected={choiceId}
           onSelect={(value) => {
             setChoiceId(value);
@@ -106,10 +81,10 @@ export function Assessment() {
 
       {step === 2 ? (
         <Question
-          prompt="Can you name what keeps happening — control, humiliation, sudden kindness, doubt cast on your memory — without explaining it away?"
+          prompt={t.assessment.q3}
           options={[
-            ["yes", "I can name the pattern."],
-            ["no", "Not yet. It still blurs."],
+            ["yes", t.assessment.nameYes],
+            ["no", t.assessment.nameNo],
           ]}
           selected={canNamePattern === null ? null : canNamePattern ? "yes" : "no"}
           onSelect={(value) => {
@@ -121,10 +96,10 @@ export function Assessment() {
 
       {step === 3 ? (
         <Question
-          prompt="Does it still feel as though what happened was mostly your fault?"
+          prompt={t.assessment.q4}
           options={[
-            ["no", "The blame has loosened."],
-            ["yes", "It still feels mostly my fault."],
+            ["no", t.assessment.blameNo],
+            ["yes", t.assessment.blameYes],
           ]}
           selected={selfBlame === null ? null : selfBlame ? "yes" : "no"}
           onSelect={(value) => {
@@ -136,10 +111,10 @@ export function Assessment() {
 
       {step === 4 ? (
         <Question
-          prompt="Are you already making something that belongs to you — a page, a plan, a skill, a move?"
+          prompt={t.assessment.q5}
           options={[
-            ["yes", "Yes. Something of mine has started."],
-            ["no", "Not yet."],
+            ["yes", t.assessment.createYes],
+            ["no", t.assessment.createNo],
           ]}
           selected={alreadyCreating === null ? null : alreadyCreating ? "yes" : "no"}
           onSelect={(value) => finish(value === "yes")}
@@ -212,49 +187,27 @@ function Result({
   onOpen: () => void;
 }) {
   const nav = useNav();
-  const stage = stageById(shoreId);
+  const { t, book } = useI18n();
+  const stage = stageById(shoreId, book);
   if (!stage) return null;
 
   return (
     <View>
-      <Text style={styles.prompt}>
-        The sentence you chose opens onto {stage.title}. Nothing behind you is closed,
-        and nothing ahead is locked.
-      </Text>
+      <Text style={styles.prompt}>{t.assessment.result(stage.title)}</Text>
       {safety === "afraid" ? (
         <View style={styles.alert}>
-          <Text style={styles.alertTitle}>Safety comes before the book.</Text>
-          <Text style={styles.alertBody}>
-            If you are in immediate danger, contact the emergency number where you are.
-            In the European Union that number is 112. This app cannot protect you in the
-            moment. The Exit Strategy chapter is for planning, not for a sudden confrontation.
-          </Text>
-          <Button label="Read the safety note" onPress={() => nav.push({ name: "safety" })} tone="sea" />
+          <Text style={styles.alertTitle}>{t.assessment.alertTitle}</Text>
+          <Text style={styles.alertBody}>{t.assessment.alertBody}</Text>
+          <Button label={t.assessment.safetyNote} onPress={() => nav.push({ name: "safety" })} tone="sea" />
         </View>
       ) : null}
-      {safety === "unsure" ? (
-        <Text style={styles.aside}>
-          If you are unsure about safety, read the safety note before you make a plan to leave.
-        </Text>
-      ) : null}
-      {!canNamePattern ? (
-        <Text style={styles.aside}>
-          Awakening is there whenever the picture blurs. You can open it without leaving the place you chose.
-        </Text>
-      ) : null}
-      {selfBlame ? (
-        <Text style={styles.aside}>
-          If self-blame is loud, Acceptance is a kind place to sit. It does not replace the place you chose.
-        </Text>
-      ) : null}
-      {alreadyCreating ? (
-        <Text style={styles.aside}>
-          Creation stays open. Making something of your own can begin before every earlier page is finished.
-        </Text>
-      ) : null}
-      <Text style={styles.choose}>You may choose another place.</Text>
+      {safety === "unsure" ? <Text style={styles.aside}>{t.assessment.unsureNote}</Text> : null}
+      {!canNamePattern ? <Text style={styles.aside}>{t.assessment.blur}</Text> : null}
+      {selfBlame ? <Text style={styles.aside}>{t.assessment.blame}</Text> : null}
+      {alreadyCreating ? <Text style={styles.aside}>{t.assessment.creating}</Text> : null}
+      <Text style={styles.choose}>{t.assessment.choose}</Text>
       <View style={styles.shores}>
-        {workbook.stages.map((item) => {
+        {book.stages.map((item) => {
           const active = item.id === shoreId;
           return (
             <Pressable
@@ -263,15 +216,13 @@ function Result({
               onPress={() => onChoose(item.id)}
               style={[styles.shore, active && styles.shoreOn]}
             >
-              <Text style={[styles.shoreNum, active && styles.shoreNumOn]}>{item.numeral}</Text>
+              <Text style={[styles.shoreNum, active && styles.shoreNumOn]}>{t.numeral(item.numeral)}</Text>
               <Text style={[styles.shoreName, active && styles.shoreNameOn]}>{item.title}</Text>
             </Pressable>
           );
         })}
       </View>
-      <Button label={`Open ${stage.title}`} onPress={onOpen} />
-      <View style={{ height: 12 }} />
-      <Button label="See the whole map" onPress={() => nav.reset({ name: "map" })} tone="sea" />
+      <Button label={t.assessment.open(stage.title)} onPress={onOpen} />
     </View>
   );
 }

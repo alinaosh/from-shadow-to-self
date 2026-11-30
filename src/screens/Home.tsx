@@ -1,120 +1,136 @@
-import { Image, Pressable, StyleSheet, Text, View } from "react-native";
+import { Image, Pressable, StyleSheet, Text, View, type ImageSourcePropType } from "react-native";
 import { stageById } from "../content";
+import { useI18n } from "../i18n";
 import { useNav } from "../nav";
 import { useShore, useStore } from "../store";
 import { colors, fonts } from "../theme";
-import { Button, Ornament, QuietLink, Screen } from "../ui";
+import { Button, mirrorFrameHeight, QuietLink, Screen, useContentWidth, useFoldHeight, WideMirror } from "../ui";
 
-const hero = require("../../assets/hero-mirror.jpg");
+const practice = require("../../assets/card-practice.jpg");
+const journal = require("../../assets/card-journal.jpg");
+
+const stageIds = ["awakening", "acceptance", "analysis", "exit", "rebuilding", "creation"];
 
 export function Home() {
   const nav = useNav();
+  const { t, book } = useI18n();
   const { data } = useStore();
   const shore = useShore();
-  const suggested = data.assessment ? stageById(data.assessment.choiceId) : undefined;
+  const suggested = data.assessment ? stageById(data.assessment.choiceId, book) : undefined;
+  const fold = useFoldHeight(true);
+  const heroH = mirrorFrameHeight(useContentWidth());
+  const cardImageH = Math.round(Math.min(120, Math.max(72, (fold - heroH - 80) / 2 - 48)));
 
   return (
     <Screen>
-      <Image source={hero} style={styles.hero} resizeMode="cover" />
-      <Text style={styles.kicker}>A digital journey of awareness, recovery and creation</Text>
-      <Text style={styles.title}>From Shadow to Self</Text>
-      <Ornament />
-      <Text style={styles.epigraph}>
-        “This book isn’t about how to survive a relationship with an abuser. It’s about how, one day, to stop living as his shadow.”
-      </Text>
+      <WideMirror height={heroH} style={styles.hero} />
+      <Text style={styles.kicker}>{t.home.kicker}</Text>
+      <Text style={styles.title}>{t.brand}</Text>
+
+      <PictureCard
+        source={practice}
+        label={t.home.workbook}
+        detail={t.home.workbookDetail}
+        imageHeight={cardImageH}
+        onPress={() => nav.reset({ name: "workbook" })}
+      />
+      <PictureCard
+        source={journal}
+        label={t.home.journal}
+        detail={t.home.journalDetail}
+        imageHeight={cardImageH}
+        onPress={() => nav.reset({ name: "journal" })}
+      />
 
       {suggested ? (
         <View style={styles.card}>
-          <Text style={styles.cardKicker}>A place you chose</Text>
+          <Text style={styles.cardKicker}>{t.home.chosen}</Text>
           <Text style={styles.cardTitle}>
-            {suggested.numeral}. {suggested.title}
+            {t.numeral(suggested.numeral)}. {suggested.title}
           </Text>
           <Text style={styles.cardBody}>{suggested.subtitle}</Text>
-          <Button
-            label="Continue this chapter"
-            onPress={() => nav.push({ name: "stage", stageId: suggested.id })}
-          />
+          <Button label={t.home.continue} onPress={() => nav.push({ name: "stage", stageId: suggested.id })} />
         </View>
       ) : (
         <View style={styles.card}>
-          <Text style={styles.cardTitle}>Where are you standing?</Text>
-          <Text style={styles.cardBody}>
-            Five quiet questions. They do not diagnose you, and they do not lock any chapter.
-          </Text>
-          <Button label="Find where I am" onPress={() => nav.push({ name: "assessment" })} />
+          <Text style={styles.cardTitle}>{t.home.where}</Text>
+          <Text style={styles.cardBody}>{t.home.five}</Text>
+          <Button label={t.home.find} onPress={() => nav.push({ name: "assessment" })} />
         </View>
       )}
 
       <View style={styles.shoreHead}>
-        <Text style={styles.section}>Marks in the glass</Text>
-        <Text style={styles.shoreCount}>
-          {shore.total === 0
-            ? "Nothing is kept until you choose to keep a page."
-            : `${shore.total} ${shore.total === 1 ? "page" : "pages"} kept`}
-        </Text>
+        <Text style={styles.section}>{t.home.marks}</Text>
+        <Text style={styles.shoreCount}>{shore.total === 0 ? t.home.none : t.home.kept(shore.total)}</Text>
       </View>
       <View style={styles.lanterns}>
-        {["I", "II", "III", "IV", "V", "VI"].map((numeral, index) => {
-          const stage = stageById(
-            ["awakening", "acceptance", "analysis", "exit", "rebuilding", "creation"][index],
-          );
+        {stageIds.map((id, index) => {
+          const stage = stageById(id, book);
           const lit = stage ? shore.byStage[stage.id] > 0 : false;
           return (
-            <View key={numeral} style={styles.lantern}>
+            <View key={id} style={styles.lantern}>
               <View style={[styles.glass, lit && styles.glassLit]} />
-              <Text style={styles.lanternNum}>{numeral}</Text>
+              <Text style={styles.lanternNum}>{t.count(index + 1)}</Text>
             </View>
           );
         })}
       </View>
-      <Text style={styles.sea}>
-        The mirror does not keep score. A mark appears when you keep a page. A missed day changes nothing.
-      </Text>
-
-      <View style={styles.tiles}>
-        <Tile label="Workbook" detail="Six stages" onPress={() => nav.reset({ name: "workbook" })} />
-        <Tile label="Journal" detail="Private pages" onPress={() => nav.reset({ name: "journal" })} />
-        <Tile label="Project" detail="Ninety days" onPress={() => nav.reset({ name: "project" })} />
-      </View>
+      <Text style={styles.sea}>{t.home.mirror}</Text>
 
       <View style={styles.links}>
-        <QuietLink label="The method" onPress={() => nav.push({ name: "about" })} />
-        <QuietLink label="Safety" onPress={() => nav.push({ name: "safety" })} />
-        <QuietLink label="Privacy" onPress={() => nav.push({ name: "privacy" })} />
+        <QuietLink label={t.home.method} onPress={() => nav.push({ name: "about" })} />
+        <QuietLink label={t.home.safety} onPress={() => nav.push({ name: "safety" })} />
+        <QuietLink label={t.home.privacy} onPress={() => nav.push({ name: "privacy" })} />
       </View>
     </Screen>
   );
 }
 
-function Tile({ label, detail, onPress }: { label: string; detail: string; onPress: () => void }) {
+function PictureCard({
+  source,
+  label,
+  detail,
+  imageHeight,
+  onPress,
+}: {
+  source: ImageSourcePropType;
+  label: string;
+  detail: string;
+  imageHeight: number;
+  onPress: () => void;
+}) {
   return (
-    <Pressable accessibilityRole="button" onPress={onPress} style={styles.tile}>
-      <Text style={styles.tileLabel}>{label}</Text>
-      <Text style={styles.tileDetail}>{detail}</Text>
+    <Pressable accessibilityRole="button" onPress={onPress} style={styles.picture}>
+      <Image
+        source={source}
+        style={[styles.pictureImage, { height: imageHeight }]}
+        resizeMode="cover"
+        accessibilityIgnoresInvertColors
+      />
+      <View style={styles.pictureCopy}>
+        <Text style={styles.pictureLabel}>{label}</Text>
+        <Text style={styles.pictureDetail}>{detail}</Text>
+      </View>
     </Pressable>
   );
 }
 
 const styles = StyleSheet.create({
-  hero: {
-    width: "78%",
-    alignSelf: "center",
-    height: 340,
-    borderRadius: 170,
-    borderWidth: 2,
-    borderColor: colors.gold,
-    marginBottom: 16,
-    backgroundColor: colors.seaDeep,
-  },
+  hero: { marginBottom: 16 },
   kicker: { fontFamily: fonts.bodyItalic, color: colors.gold, fontSize: 13 },
-  title: { fontFamily: fonts.display, fontSize: 40, lineHeight: 44, color: colors.seaDeep },
-  epigraph: {
-    fontFamily: fonts.displayItalic,
-    fontSize: 22,
-    lineHeight: 30,
-    color: colors.sea,
-    marginBottom: 16,
+  title: { fontFamily: fonts.display, fontSize: 36, lineHeight: 38, color: colors.seaDeep, marginBottom: 10 },
+  picture: {
+    borderRadius: 22,
+    overflow: "hidden",
+    borderWidth: 1,
+    borderColor: colors.line,
+    backgroundColor: colors.card,
+    marginBottom: 8,
   },
+  pictureImage: { width: "100%", height: 112 },
+  pictureCopy: { paddingHorizontal: 12, paddingVertical: 7 },
+  pictureLabel: { fontFamily: fonts.display, fontSize: 24, lineHeight: 26, color: colors.seaDeep },
+  pictureDetail: { fontFamily: fonts.bodyItalic, fontSize: 13, color: colors.inkSoft, marginTop: 2 },
   card: {
     backgroundColor: colors.card,
     borderRadius: 18,
@@ -143,16 +159,5 @@ const styles = StyleSheet.create({
   glassLit: { backgroundColor: colors.gold, borderColor: colors.gold },
   lanternNum: { fontFamily: fonts.display, color: colors.inkSoft, fontSize: 14 },
   sea: { fontFamily: fonts.bodyItalic, color: colors.inkSoft, fontSize: 13, lineHeight: 20, marginBottom: 18 },
-  tiles: { flexDirection: "row", gap: 8 },
-  tile: {
-    flex: 1,
-    backgroundColor: colors.roseWash,
-    borderRadius: 16,
-    paddingVertical: 14,
-    paddingHorizontal: 8,
-    alignItems: "center",
-  },
-  tileLabel: { fontFamily: fonts.display, fontSize: 18, color: colors.roseDeep },
-  tileDetail: { fontFamily: fonts.body, fontSize: 11, color: colors.inkSoft, marginTop: 2 },
-  links: { flexDirection: "row", justifyContent: "space-between", marginTop: 22 },
+  links: { flexDirection: "row", justifyContent: "space-between" },
 });

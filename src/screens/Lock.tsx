@@ -1,23 +1,28 @@
 import { useState } from "react";
 import { StyleSheet, Text, TextInput, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { useI18n } from "../i18n";
 import { useNav } from "../nav";
 import { useStore } from "../store";
 import { colors, fonts } from "../theme";
-import { Button } from "../ui";
+import { Button, LangSwitch, QuietButton } from "../ui";
 
 export function Lock() {
   const insets = useSafeAreaInsets();
   const nav = useNav();
-  const { unlock, data } = useStore();
+  const { t } = useI18n();
+  const { unlock } = useStore();
   const [pin, setPin] = useState("");
   const [wrong, setWrong] = useState(false);
 
   return (
     <View style={[styles.screen, { paddingTop: insets.top + 48 }]}>
-      <Text style={styles.kicker}>From Shadow to Self</Text>
-      <Text style={styles.title}>The door is shut</Text>
-      <Text style={styles.body}>Enter the 4-digit code. The pages stay on this phone either way.</Text>
+      <View style={styles.top}>
+        <Text style={styles.kicker}>{t.lock.kicker}</Text>
+        <LangSwitch />
+      </View>
+      <Text style={styles.title}>{t.lock.title}</Text>
+      <Text style={styles.body}>{t.lock.body}</Text>
       <TextInput
         value={pin}
         onChangeText={(value) => {
@@ -30,9 +35,9 @@ export function Lock() {
         placeholderTextColor="#C7B4A6"
         style={styles.input}
       />
-      {wrong ? <Text style={styles.wrong}>That code does not open the door.</Text> : null}
+      {wrong ? <Text style={styles.wrong}>{t.lock.wrong}</Text> : null}
       <Button
-        label="Open"
+        label={t.lock.open}
         onPress={() => {
           unlock(pin).then((ok) => {
             if (!ok) {
@@ -40,23 +45,21 @@ export function Lock() {
               setPin("");
               return;
             }
-            nav.reset(data.welcomeSeen ? { name: "home" } : { name: "welcome" });
+            nav.reset({ name: "welcome" });
           });
         }}
       />
-      <Text
-        style={styles.quiet}
-        onPress={() => nav.push({ name: "discreet" })}
-      >
-        Quiet
-      </Text>
+      <View style={{ marginTop: 22 }}>
+        <QuietButton onPress={() => nav.push({ name: "discreet" })} />
+      </View>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: colors.ivory, paddingHorizontal: 28 },
-  kicker: { fontFamily: fonts.displayItalic, color: colors.sea, fontSize: 18 },
+  top: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", gap: 12 },
+  kicker: { fontFamily: fonts.displayItalic, color: colors.sea, fontSize: 18, flex: 1 },
   title: { fontFamily: fonts.display, fontSize: 42, color: colors.seaDeep, marginTop: 8 },
   body: { fontFamily: fonts.body, color: colors.inkSoft, fontSize: 15, lineHeight: 24, marginVertical: 16 },
   input: {
@@ -72,5 +75,4 @@ const styles = StyleSheet.create({
     marginBottom: 12,
   },
   wrong: { fontFamily: fonts.bodyItalic, color: colors.roseDeep, marginBottom: 12 },
-  quiet: { fontFamily: fonts.body, color: colors.roseDeep, textAlign: "center", marginTop: 22 },
 });

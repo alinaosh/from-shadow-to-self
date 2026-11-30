@@ -1,27 +1,29 @@
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { useI18n } from "../i18n";
 import { useNav } from "../nav";
-
-const lines = ["Milk", "Bread", "Green apples", "Flowers for the table", "Call the clinic at 4", "Library books due"];
 
 export function Discreet() {
   const nav = useNav();
+  const { lang, t } = useI18n();
   const insets = useSafeAreaInsets();
+  const day = new Date().toLocaleDateString(lang === "ru" ? "ru-RU" : "en-GB", { weekday: "long" });
+  const today = day.charAt(0).toUpperCase() + day.slice(1);
   return (
     <View style={[styles.screen, { paddingTop: insets.top + 18 }]}>
       <View style={styles.head}>
-        <Text style={styles.day}>Saturday</Text>
-        <Pressable accessibilityRole="button" accessibilityLabel="Return" onPress={nav.back} hitSlop={12}>
+        <Text style={styles.day}>{today}</Text>
+        <Pressable accessibilityRole="button" accessibilityLabel={t.discreet.return} onPress={nav.back} hitSlop={12}>
           <Text style={styles.flower}>○</Text>
         </Pressable>
       </View>
-      <Text style={styles.note}>Notes</Text>
-      {lines.map((line) => (
+      <Text style={styles.note}>{t.discreet.notes}</Text>
+      {t.discreet.lines.map((line) => (
         <Text key={line} style={styles.line}>
           ○  {line}
         </Text>
       ))}
-      <Text style={styles.hint}>Tap the mark when you are alone.</Text>
+      <Text style={styles.hint}>{t.discreet.hint}</Text>
     </View>
   );
 }

@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { stageById } from "../content";
+import { useI18n } from "../i18n";
 import { useNav } from "../nav";
 import { useStore, type ProjectCard } from "../store";
 import { colors, fonts } from "../theme";
@@ -8,19 +9,16 @@ import { Field, Ornament, Screen } from "../ui";
 
 type Pane = "card" | "plan" | "chapters";
 
-const panes: { id: Pane; label: string }[] = [
-  { id: "card", label: "Project card" },
-  { id: "plan", label: "90-day plan" },
-  { id: "chapters", label: "Chapters" },
-];
+const paneIds: Pane[] = ["card", "plan", "chapters"];
 
 export function Project() {
   const nav = useNav();
+  const { t, book } = useI18n();
   const { data, setProject } = useStore();
   const [pane, setPane] = useState<Pane>("card");
   const card = data.project;
   const filled = Object.values(card).filter((value) => value.trim()).length;
-  const creation = stageById("creation");
+  const creation = stageById("creation", book);
 
   const bind = (key: keyof ProjectCard) => ({
     value: card[key],
@@ -29,26 +27,21 @@ export function Project() {
 
   return (
     <Screen>
-      <Text style={styles.kicker}>My personal project</Text>
-      <Text style={styles.title}>Something of your own</Text>
+      <Text style={styles.kicker}>{t.project.kicker}</Text>
+      <Text style={styles.title}>{t.project.title}</Text>
       <Ornament />
-      <Text style={styles.lead}>
-        Creation is the sixth part of the method. These pages turn what you lived into a direction, not a verdict on the years.
-      </Text>
-      <Text style={styles.motion}>
-        {filled === 0
-          ? "Nothing here is in motion yet."
-          : `${filled} of 8 project pages have your words. This counts the project only.`}
-      </Text>
+      <Text style={styles.lead}>{t.project.lead}</Text>
+      <Text style={styles.motion}>{filled === 0 ? t.project.none : t.project.filled(filled)}</Text>
       <View style={styles.bar}>
         <View style={[styles.barFill, { width: `${(filled / 8) * 100}%` }]} />
       </View>
       <View style={styles.tabs}>
-        {panes.map((item) => {
-          const active = pane === item.id;
+        {paneIds.map((id) => {
+          const active = pane === id;
+          const label = id === "card" ? t.project.card : id === "plan" ? t.project.plan : t.project.chapters;
           return (
-            <Pressable accessibilityRole="button" key={item.id} onPress={() => setPane(item.id)} style={[styles.tab, active && styles.tabOn]}>
-              <Text style={[styles.tabText, active && styles.tabTextOn]}>{item.label}</Text>
+            <Pressable accessibilityRole="button" key={id} onPress={() => setPane(id)} style={[styles.tab, active && styles.tabOn]}>
+              <Text style={[styles.tabText, active && styles.tabTextOn]}>{label}</Text>
             </Pressable>
           );
         })}
@@ -56,26 +49,22 @@ export function Project() {
 
       {pane === "card" ? (
         <View>
-          <Field label="Project name" placeholder="A name, if one has arrived" {...bind("name")} />
-          <Field label="What I want to make" {...bind("make")} />
-          <Field label="Who it is for" {...bind("audience")} />
-          <Field label="Purpose" {...bind("purpose")} />
-          <Field label="Abilities I will use" {...bind("abilities")} />
+          <Field label={t.project.name} placeholder={t.project.nameHint} {...bind("name")} />
+          <Field label={t.project.make} {...bind("make")} />
+          <Field label={t.project.audience} {...bind("audience")} />
+          <Field label={t.project.purpose} {...bind("purpose")} />
+          <Field label={t.project.abilities} {...bind("abilities")} />
         </View>
       ) : null}
 
       {pane === "plan" ? (
         <View>
-          <Text style={styles.hint}>
-            Days 1–30, planning: put the idea into words, name who it is for, look at what you already have, choose one measurable result.
-          </Text>
-          <Field label="Days 1–30 · Planning" {...bind("planning")} />
-          <Text style={styles.hint}>Days 31–60, creating: prepare the first materials and make the changes the work needs.</Text>
-          <Field label="Days 31–60 · Creating" {...bind("creating")} />
-          <Text style={styles.hint}>
-            Days 61–90, practice: show the work, launch the first version, and decide the next step.
-          </Text>
-          <Field label="Days 61–90 · Putting into practice" {...bind("practice")} />
+          <Text style={styles.hint}>{t.project.planHint}</Text>
+          <Field label={t.project.planning} {...bind("planning")} />
+          <Text style={styles.hint}>{t.project.createHint}</Text>
+          <Field label={t.project.creating} {...bind("creating")} />
+          <Text style={styles.hint}>{t.project.practiceHint}</Text>
+          <Field label={t.project.practice} {...bind("practice")} />
         </View>
       ) : null}
 

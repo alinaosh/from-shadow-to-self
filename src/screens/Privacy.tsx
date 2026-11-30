@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { StyleSheet, Text, TextInput, View } from "react-native";
+import { useI18n } from "../i18n";
 import { useNav } from "../nav";
 import { useStore } from "../store";
 import { colors, fonts } from "../theme";
@@ -7,6 +8,7 @@ import { Button, Ornament, Screen } from "../ui";
 
 export function Privacy() {
   const nav = useNav();
+  const { t } = useI18n();
   const { data, setPin, clearPin, erase } = useStore();
   const [pin, setPinValue] = useState("");
   const [confirmErase, setConfirmErase] = useState(false);
@@ -14,62 +16,58 @@ export function Privacy() {
 
   return (
     <Screen back>
-      <Text style={styles.kicker}>On this phone</Text>
-      <Text style={styles.title}>Privacy</Text>
+      <Text style={styles.kicker}>{t.privacy.kicker}</Text>
+      <Text style={styles.title}>{t.privacy.title}</Text>
       <Ornament />
-      <Text style={styles.body}>
-        Journal pages, exercises and the project stay in this app’s storage. They are not sent anywhere. A code only gates the door. It is not full encryption yet.
-      </Text>
-      <Text style={styles.sub}>{data.pinHash ? "Change the code" : "Set a 4-digit code"}</Text>
+      <Text style={styles.body}>{t.privacy.body}</Text>
+      <Text style={styles.sub}>{data.pinHash ? t.privacy.change : t.privacy.set}</Text>
       <TextInput
         value={pin}
         onChangeText={(value) => setPinValue(value.replace(/\D/g, "").slice(0, 4))}
         keyboardType="number-pad"
         secureTextEntry
-        placeholder="4 digits"
+        placeholder={t.privacy.digits}
         placeholderTextColor="#B7A394"
         style={styles.input}
       />
       <Button
-        label="Save code"
+        label={t.privacy.save}
         onPress={() => {
           if (pin.length !== 4) {
-            setMessage("Use exactly 4 digits.");
+            setMessage(t.privacy.exact);
             return;
           }
           setPin(pin).then(() => {
             setPinValue("");
-            setMessage("The door will ask for this code the next time you open the app.");
+            setMessage(t.privacy.next);
           });
         }}
       />
       {data.pinHash ? (
         <View style={{ marginTop: 10 }}>
           <Button
-            label="Remove the code"
+            label={t.privacy.remove}
             tone="sea"
             onPress={() => {
               clearPin();
-              setMessage("The code is gone. The pages are still here.");
+              setMessage(t.privacy.gone);
             }}
           />
         </View>
       ) : null}
       {message ? <Text style={styles.message}>{message}</Text> : null}
-      <Text style={styles.sub}>Erase everything</Text>
-      <Text style={styles.body}>
-        This deletes the journal, the exercises, the project and the code from this phone. It cannot be undone.
-      </Text>
+      <Text style={styles.sub}>{t.privacy.eraseTitle}</Text>
+      <Text style={styles.body}>{t.privacy.eraseBody}</Text>
       {confirmErase ? (
         <Button
-          label="Yes, erase everything"
+          label={t.privacy.yes}
           onPress={() => {
             erase();
             nav.reset({ name: "welcome" });
           }}
         />
       ) : (
-        <Button label="Erase everything" tone="sea" onPress={() => setConfirmErase(true)} />
+        <Button label={t.privacy.eraseTitle} tone="sea" onPress={() => setConfirmErase(true)} />
       )}
     </Screen>
   );

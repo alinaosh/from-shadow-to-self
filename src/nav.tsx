@@ -5,19 +5,17 @@ export type Route =
   | { name: "welcome" }
   | { name: "assessment" }
   | { name: "home" }
-  | { name: "map" }
   | { name: "workbook" }
   | { name: "stage"; stageId: string }
   | { name: "block"; stageId: string; blockId: string }
   | { name: "journal" }
-  | { name: "project" }
   | { name: "about" }
   | { name: "safety" }
   | { name: "privacy" }
   | { name: "discreet" }
   | { name: "lock" };
 
-export type TabName = "home" | "map" | "workbook" | "journal" | "project";
+export type TabName = "home" | "workbook" | "journal" | "about";
 
 type NavValue = {
   route: Route;
@@ -53,9 +51,8 @@ export function useNav() {
 }
 
 export function tabFor(route: Route): TabName {
-  if (route.name === "map") return "map";
   if (route.name === "journal") return "journal";
-  if (route.name === "project") return "project";
+  if (route.name === "about") return "about";
   if (route.name === "workbook" || route.name === "stage" || route.name === "block") {
     return "workbook";
   }

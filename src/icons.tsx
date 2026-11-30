@@ -59,6 +59,20 @@ export function IconFeather({ color }: Props) {
   );
 }
 
+export function IconMirror({ color }: Props) {
+  return (
+    <Svg width={22} height={22} viewBox="0 0 24 24" fill="none">
+      <Path
+        d="M12 3.4c2.6 0 4.7 3.1 4.7 7.1 0 2.5-1 4.5-2.3 5.8-.5.5-.8 1.1-.8 1.8v.7H10.4v-.7c0-.7-.3-1.3-.8-1.8-1.3-1.3-2.3-3.3-2.3-5.8 0-4 2.1-7.1 4.7-7.1Z"
+        stroke={color}
+        strokeWidth={1.4}
+        strokeLinejoin="round"
+      />
+      <Path d="M9.6 20.6h4.8" stroke={color} strokeWidth={1.4} strokeLinecap="round" />
+    </Svg>
+  );
+}
+
 export function IconStar({ color }: Props) {
   return (
     <Svg width={22} height={22} viewBox="0 0 24 24" fill="none">

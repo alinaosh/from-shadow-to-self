@@ -1,4 +1,5 @@
 import data from "./content/workbook.json";
+import russian from "./content/workbook.ru.json";
 
 export type Field = { id: string; label: string };
 export type Exercise = {
@@ -26,13 +27,18 @@ export type Stage = {
 export type Workbook = { intro: string[]; stages: Stage[] };
 
 export const workbook = data as Workbook;
+export const workbookRu = russian as Workbook;
 
-export function stageById(id: string): Stage | undefined {
-  return workbook.stages.find((stage) => stage.id === id);
+export function workbookFor(lang: "ru" | "en"): Workbook {
+  return lang === "ru" ? workbookRu : workbook;
 }
 
-export function blockById(stageId: string, blockId: string) {
-  const stage = stageById(stageId);
+export function stageById(id: string, book: Workbook = workbook): Stage | undefined {
+  return book.stages.find((stage) => stage.id === id);
+}
+
+export function blockById(stageId: string, blockId: string, book: Workbook = workbook) {
+  const stage = stageById(stageId, book);
   const block = stage?.blocks.find((item) => item.id === blockId);
   if (!stage || !block) return null;
   return { stage, block };

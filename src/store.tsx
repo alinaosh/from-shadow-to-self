@@ -47,11 +47,34 @@ export type ProjectCard = {
 
 type Answer = { fields: Record<string, string>; updatedAt: string };
 
-export type Lang = "ru" | "en";
+export type Lang = "ru" | "en" | "de";
+
+export function isLang(value: unknown): value is Lang {
+  return value === "ru" || value === "en" || value === "de";
+}
+
+function langFromQuery(): Lang | null {
+  if (typeof window === "undefined") return null;
+  try {
+    const raw = new URLSearchParams(window.location.search).get("lang");
+    if (!raw) return null;
+    const code = raw.trim().toLowerCase();
+    if (code === "ru" || code.startsWith("ru-")) return "ru";
+    if (code === "de" || code.startsWith("de-")) return "de";
+    if (code === "en" || code.startsWith("en-")) return "en";
+  } catch {
+    return null;
+  }
+  return null;
+}
 
 function initialLang(): Lang {
-  const code = typeof navigator !== "undefined" ? navigator.language : "";
-  return code.toLowerCase().startsWith("ru") ? "ru" : "en";
+  const fromQuery = langFromQuery();
+  if (fromQuery) return fromQuery;
+  const code = typeof navigator !== "undefined" ? navigator.language.toLowerCase() : "";
+  if (code.startsWith("ru")) return "ru";
+  if (code.startsWith("de")) return "de";
+  return "en";
 }
 
 export type Data = {
@@ -122,26 +145,27 @@ export function StoreProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     let alive = true;
+    // Share links like ?lang=de win over a previously saved language, then persist via the save effect.
+    const queryLang = langFromQuery();
     AsyncStorage.getItem(STORAGE_KEY)
       .then((raw) => {
         if (!alive) return;
         if (!raw) {
-          setData((prev) => ({ ...prev, lang: initialLang() }));
+          setData((prev) => ({ ...prev, lang: queryLang ?? initialLang() }));
           return;
         }
-        if (raw) {
-          const parsed = JSON.parse(raw) as Partial<Data>;
-          const next: Data = {
-            ...emptyData(),
-            ...parsed,
-            lang: parsed.lang === "ru" || parsed.lang === "en" ? parsed.lang : initialLang(),
-            project: { ...emptyProject(), ...parsed.project },
-            answers: parsed.answers ?? {},
-            journal: parsed.journal ?? [],
-          };
-          setData(next);
-          setUnlocked(!next.pinHash);
-        }
+        const parsed = JSON.parse(raw) as Partial<Data>;
+        const storedLang = isLang(parsed.lang) ? parsed.lang : null;
+        const next: Data = {
+          ...emptyData(),
+          ...parsed,
+          lang: queryLang ?? storedLang ?? initialLang(),
+          project: { ...emptyProject(), ...parsed.project },
+          answers: parsed.answers ?? {},
+          journal: parsed.journal ?? [],
+        };
+        setData(next);
+        setUnlocked(!next.pinHash);
       })
       .catch(() => undefined)
       .finally(() => {

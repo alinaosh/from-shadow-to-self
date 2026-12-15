@@ -150,9 +150,11 @@ export function QuietLink({ label, onPress }: { label: string; onPress: () => vo
 
 export function LangSwitch() {
   const { lang, setLang, t } = useI18n();
+  const label = (code: "ru" | "en" | "de") =>
+    code === "ru" ? t.langRu : code === "de" ? t.langDe : t.langEn;
   return (
     <View style={styles.lang}>
-      {(["ru", "en"] as const).map((code) => {
+      {(["ru", "en", "de"] as const).map((code) => {
         const active = lang === code;
         return (
           <Pressable
@@ -161,7 +163,7 @@ export function LangSwitch() {
             onPress={() => setLang(code)}
             style={[styles.langBtn, active && styles.langOn]}
           >
-            <Text style={[styles.langText, active && styles.langTextOn]}>{code === "ru" ? t.langRu : t.langEn}</Text>
+            <Text style={[styles.langText, active && styles.langTextOn]}>{label(code)}</Text>
           </Pressable>
         );
       })}

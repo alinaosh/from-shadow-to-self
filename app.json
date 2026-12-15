@@ -27,6 +27,9 @@
     "plugins": [
       "expo-font",
       "expo-secure-store"
-    ]
+    ],
+    "experiments": {
+      "baseUrl": "/from-shadow-to-self"
+    }
   }
 }

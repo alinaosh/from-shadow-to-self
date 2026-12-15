@@ -32,4 +32,10 @@ A gilt mark appears when a page has words in it. There is no streak, no score fo
 
 `src/content/workbook.json` is structured from the approved English workbook. Wording is the author’s. The stage heading for Analysis was missing in the export and restored from the technical brief. New interface sentences are separate from the chapters.
 
-The repository is private because the workbook is the product.
+UI and workbook copy ship in **English, Russian, and German** (`en` / `ru` / `de`). Switch languages in the app chrome, or open the web preview with `?lang=de` (also `en`, `ru`).
+
+## Web preview
+
+Shareable static build (GitHub Pages from this repo’s `gh-pages` branch):
+
+https://alinaosh.github.io/from-shadow-to-self/?lang=de

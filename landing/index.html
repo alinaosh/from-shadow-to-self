@@ -3,24 +3,30 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="Aus dem Schatten zu sich selbst — Begleitung für Frauen, die missbräuchliche Beziehungen verlassen. Die Begleitung bleibt immer kostenlos."
-    />
-    <title>Aus dem Schatten zu sich selbst</title>
+    <meta name="description" data-i18n="metaDescription" content="" />
+    <title data-i18n="title">From Shadow to Self</title>
     <link rel="icon" href="assets/favicon.png" type="image/png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <a class="skip" href="#inhalt">Zum Inhalt</a>
+    <a class="skip" href="#content" data-i18n="skip">Skip to content</a>
 
-    <header class="hero" id="oben">
+    <nav class="lang" aria-label="Language">
+      <span class="lang__label" data-i18n="langLabel">Language</span>
+      <div class="lang__chips" role="group">
+        <button type="button" class="lang__chip" data-set-lang="ru" aria-pressed="false">Russ</button>
+        <button type="button" class="lang__chip" data-set-lang="en" aria-pressed="false">Eng</button>
+        <button type="button" class="lang__chip" data-set-lang="de" aria-pressed="false">Deu</button>
+      </div>
+    </nav>
+
+    <header class="hero" id="top">
       <div class="hero__media" aria-hidden="true">
         <img
           class="hero__image"
@@ -33,118 +39,86 @@
         <div class="hero__veil"></div>
       </div>
       <div class="hero__inner">
-        <p class="hero__brand reveal">Aus dem Schatten zu sich selbst</p>
-        <h1 class="hero__title reveal delay-1">
-          Begleitung auf dem Weg<br />zurück zu sich selbst
+        <p class="hero__brand reveal" data-i18n="brand">From Shadow to Self</p>
+        <h1 class="hero__title reveal delay-1" data-i18n-html="heroTitleHtml">
+          Accompaniment on the way<br />back to yourself
         </h1>
-        <p class="hero__lead reveal delay-2">
-          Für Frauen, die missbräuchliche Beziehungen verlassen — und für alle,
-          die sie dabei unterstützen möchten.
+        <p class="hero__lead reveal delay-2" data-i18n="heroLead">
+          For women leaving abusive relationships — and for everyone who wants to
+          support them.
         </p>
         <div class="hero__actions reveal delay-3">
-          <a class="btn btn--primary" href="#spenden">Spenden</a>
-          <a class="btn btn--ghost" href="#was">Mehr erfahren</a>
+          <a class="btn btn--primary" href="#donate-section" data-i18n="ctaDonate">Donate</a>
+          <a class="btn btn--ghost" href="#what" data-i18n="ctaMore">Learn more</a>
         </div>
       </div>
     </header>
 
-    <main id="inhalt">
-      <section class="section" id="was" aria-labelledby="was-title">
+    <main id="content">
+      <section class="section" id="what" aria-labelledby="what-title">
         <div class="section__inner">
-          <p class="kicker reveal">Was es ist</p>
-          <h2 class="section__title reveal delay-1" id="was-title">
-            Ein Ort der Begleitung
+          <p class="kicker reveal" data-i18n="whatKicker">What it is</p>
+          <h2 class="section__title reveal delay-1" id="what-title" data-i18n="whatTitle">
+            A place of accompaniment
           </h2>
           <div class="ornament reveal delay-1" aria-hidden="true">
             <span class="ornament__line"></span>
             <span class="ornament__mark"></span>
             <span class="ornament__line"></span>
           </div>
-          <p class="prose reveal delay-2">
-            <em>Aus dem Schatten zu sich selbst</em> unterstützt Frauen weltweit,
-            die häusliche Gewalt und toxische Beziehungen hinter sich lassen.
-            Die Arbeit beginnt dort, wo Erkennen und Loslösen möglich werden —
-            und führt weiter zur Rückgewinnung der eigenen Identität und zum
-            Aufbau eines neuen Lebens.
-          </p>
-          <p class="prose reveal delay-3">
-            Das ist keine Diagnose und keine Notfallhilfe. In akuter Gefahr
-            wählen Sie bitte die Notrufnummer vor Ort — in der Europäischen
-            Union ist das die <strong>112</strong>.
-          </p>
+          <p class="prose reveal delay-2" data-i18n-html="whatP1Html"></p>
+          <p class="prose reveal delay-3" data-i18n-html="whatP2Html"></p>
         </div>
       </section>
 
-      <section class="section section--wash" id="kostenlos" aria-labelledby="free-title">
+      <section class="section section--wash" id="free" aria-labelledby="free-title">
         <div class="section__inner">
-          <p class="kicker reveal">Immer kostenlos</p>
-          <h2 class="section__title reveal delay-1" id="free-title">
-            Die Begleitung bleibt frei
+          <p class="kicker reveal" data-i18n="freeKicker">Always free</p>
+          <h2 class="section__title reveal delay-1" id="free-title" data-i18n="freeTitle">
+            The accompaniment stays free
           </h2>
           <div class="ornament reveal delay-1" aria-hidden="true">
             <span class="ornament__line"></span>
             <span class="ornament__mark"></span>
             <span class="ornament__line"></span>
           </div>
-          <p class="prose reveal delay-2">
-            Das Begleitungsprojekt für Frauen, die missbräuchliche Beziehungen
-            verlassen, ist und bleibt <strong>immer kostenlos</strong>. Niemand
-            soll wegen Geld zurückbleiben müssen, wenn sie den Schritt in die
-            eigene Freiheit wagt.
-          </p>
+          <p class="prose reveal delay-2" data-i18n-html="freeP1Html"></p>
         </div>
       </section>
 
-      <section class="section" id="hilfe" aria-labelledby="help-title">
+      <section class="section" id="help" aria-labelledby="help-title">
         <div class="section__inner">
-          <p class="kicker reveal">Wie wir helfen</p>
-          <h2 class="section__title reveal delay-1" id="help-title">
-            Sechs Etappen der Befreiung
+          <p class="kicker reveal" data-i18n="helpKicker">How we help</p>
+          <h2 class="section__title reveal delay-1" id="help-title" data-i18n="helpTitle">
+            Six stages of liberation
           </h2>
           <div class="ornament reveal delay-1" aria-hidden="true">
             <span class="ornament__line"></span>
             <span class="ornament__mark"></span>
             <span class="ornament__line"></span>
           </div>
-          <p class="prose reveal delay-2">
-            Die Methode — von Anastasia Zorina aus eigener Erfahrung geschrieben —
-            führt in sechs Etappen von Befreiung über Heilung zum Schaffen:
-            Erkennen, Annehmen, Verstehen, Planen, Wiederaufbauen und etwas
-            Eigenes entstehen lassen.
-          </p>
-          <ul class="stages reveal delay-3">
-            <li>Erwachen</li>
-            <li>Annahme</li>
-            <li>Analyse</li>
-            <li>Ausstiegsstrategie</li>
-            <li>Wiederaufbau</li>
-            <li>Schaffen</li>
-          </ul>
-          <p class="prose reveal delay-3">
-            Dazu gehört ein privates Arbeitsheft auf dem Telefon — mit Raum zum
-            Schreiben, einer Taste „Leise“ zum Verdecken der Seite, und ohne
-            Punkte, Streaks oder Druck. Begleitung heißt: in Ihrem Tempo, an
-            einem Ort, den Sie wählen.
-          </p>
+          <p class="prose reveal delay-2" data-i18n="helpP1"></p>
+          <ul class="stages reveal delay-3" data-i18n-stages></ul>
+          <p class="prose reveal delay-3" data-i18n="helpP2"></p>
         </div>
       </section>
 
-      <section class="section section--donate" id="spenden" aria-labelledby="donate-title">
+      <section
+        class="section section--donate"
+        id="donate-section"
+        aria-labelledby="donate-title"
+      >
         <div class="section__inner">
-          <p class="kicker reveal">Unterstützen</p>
-          <h2 class="section__title reveal delay-1" id="donate-title">
-            Damit die Begleitung frei bleibt
+          <p class="kicker reveal" data-i18n="donateKicker">Support</p>
+          <h2 class="section__title reveal delay-1" id="donate-title" data-i18n="donateTitle">
+            So the accompaniment can stay free
           </h2>
           <div class="ornament reveal delay-1" aria-hidden="true">
             <span class="ornament__line"></span>
             <span class="ornament__mark"></span>
             <span class="ornament__line"></span>
           </div>
-          <p class="prose reveal delay-2">
-            Spenden ermöglichen die kostenlose Begleitung für Frauen und den
-            Ausbau von Angeboten in Deutschland und darüber hinaus. Jeder
-            Beitrag zählt — auch ein kleiner.
-          </p>
+          <p class="prose reveal delay-2" data-i18n="donateP1"></p>
           <!-- DONATE_LINK: replace href="#donate" with the real donation URL, then delete data-donate-placeholder and the note below. -->
           <p class="donate-actions reveal delay-3">
             <a
@@ -152,35 +126,33 @@
               id="donate-cta"
               href="#donate"
               data-donate-placeholder="true"
+              data-i18n="donateCta"
             >
-              Jetzt spenden
+              Donate now
             </a>
           </p>
-          <p class="donate-note reveal delay-3" id="donate">
-            Spendenlink ist ein Platzhalter (<code>#donate</code>) — bitte durch
-            die echte URL ersetzen.
-          </p>
+          <p class="donate-note reveal delay-3" id="donate" data-i18n-html="donateNoteHtml"></p>
         </div>
       </section>
     </main>
 
     <footer class="footer">
       <div class="footer__inner">
-        <p class="footer__brand">Aus dem Schatten zu sich selbst</p>
-        <p class="footer__meta">
-          From Shadow to Self · Für Frauen und Unterstützerinnen in Deutschland
-        </p>
-        <p class="footer__safety">
-          Bei unmittelbarer Gefahr: Notruf <strong>112</strong> (EU).
-        </p>
+        <p class="footer__brand" data-i18n="footerBrand">From Shadow to Self</p>
+        <p class="footer__meta" data-i18n="footerMeta"></p>
+        <p class="footer__safety" data-i18n-html="footerSafetyHtml"></p>
         <p class="footer__app">
-          <a href="https://alinaosh.github.io/from-shadow-to-self/?lang=de"
-            >App-Vorschau (Deutsch)</a
+          <a
+            id="app-preview"
+            href="https://alinaosh.github.io/from-shadow-to-self/?lang=en"
+            data-i18n="footerApp"
+            >App preview</a
           >
         </p>
       </div>
     </footer>
 
+    <script src="i18n.js"></script>
     <script src="script.js" defer></script>
   </body>
 </html>

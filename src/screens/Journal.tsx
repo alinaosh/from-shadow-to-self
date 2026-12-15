@@ -68,7 +68,9 @@ export function Journal() {
         <Pressable key={entry.id} onPress={() => setEditing(entry)} style={styles.card}>
           <Text style={styles.cardTitle}>{entry.title.trim() || t.journal.untitled}</Text>
           <Text style={styles.cardMeta}>
-            {new Date(entry.createdAt).toLocaleDateString(lang === "ru" ? "ru-RU" : "en-GB")}
+            {new Date(entry.createdAt).toLocaleDateString(
+              lang === "ru" ? "ru-RU" : lang === "de" ? "de-DE" : "en-GB",
+            )}
             {entry.mood ? `  ·  ${t.journal.moods[entry.mood]}` : ""}
           </Text>
           <Text style={styles.cardBody} numberOfLines={4}>

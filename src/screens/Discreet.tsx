@@ -7,7 +7,10 @@ export function Discreet() {
   const nav = useNav();
   const { lang, t } = useI18n();
   const insets = useSafeAreaInsets();
-  const day = new Date().toLocaleDateString(lang === "ru" ? "ru-RU" : "en-GB", { weekday: "long" });
+  const day = new Date().toLocaleDateString(
+    lang === "ru" ? "ru-RU" : lang === "de" ? "de-DE" : "en-GB",
+    { weekday: "long" },
+  );
   const today = day.charAt(0).toUpperCase() + day.slice(1);
   return (
     <View style={[styles.screen, { paddingTop: insets.top + 18 }]}>

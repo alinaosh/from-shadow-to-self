@@ -1,4 +1,5 @@
 import data from "./content/workbook.json";
+import german from "./content/workbook.de.json";
 import russian from "./content/workbook.ru.json";
 
 export type Field = { id: string; label: string };
@@ -28,9 +29,12 @@ export type Workbook = { intro: string[]; stages: Stage[] };
 
 export const workbook = data as Workbook;
 export const workbookRu = russian as Workbook;
+export const workbookDe = german as Workbook;
 
-export function workbookFor(lang: "ru" | "en"): Workbook {
-  return lang === "ru" ? workbookRu : workbook;
+export function workbookFor(lang: "ru" | "en" | "de"): Workbook {
+  if (lang === "ru") return workbookRu;
+  if (lang === "de") return workbookDe;
+  return workbook;
 }
 
 export function stageById(id: string, book: Workbook = workbook): Stage | undefined {
